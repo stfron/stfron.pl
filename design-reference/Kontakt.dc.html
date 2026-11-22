@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Kontakt – Stanisław (stfron)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#111111;text-decoration:none}
+:focus-visible{outline:3px solid #2F4BFF;outline-offset:4px;border-radius:8px}
+input:focus-visible,textarea:focus-visible{outline-offset:2px}
+.skip{position:absolute;left:16px;top:-80px;z-index:80;background:#111111;color:#FFFFFF!important;padding:12px 18px;border-radius:10px}.skip:focus{top:16px}
+.fs1{zoom:1.15}.fs2{zoom:1.3}
+.ul a{text-decoration:underline!important;text-underline-offset:4px}
+.ls p,.ls [style*="line-height:1.45"],.ls [style*="line-height: 1.45"],.ls [style*="line-height:1.5"],.ls [style*="line-height: 1.5"]{line-height:1.85!important;letter-spacing:.03em!important;word-spacing:.08em!important}
+.rm *,.rm *::before,.rm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.hc [style*="color:#555B66"],.hc [style*="color: rgb(85, 91, 102)"]{color:#111111!important}.hc [style*="color:#E3E8FF"],.hc [style*="color: rgb(227, 232, 255)"]{color:#FFFFFF!important}
+.dark{background:#0E1116!important;color:#E6EDF3!important}.dark a{color:#E6EDF3}.dark a:hover{color:#8FA2FF}
+.dark [style*="background:#FFFFFF"],.dark [style*="background: rgb(255, 255, 255)"]{background:#161B22!important}.dark [style*="background:#E8EAEE"],.dark [style*="background: rgb(232, 234, 238)"]{background:#21262D!important}
+.dark [style*="color:#111111"],.dark [style*="color: rgb(17, 17, 17)"]{color:#E6EDF3!important}.dark [style*="color:#555B66"],.dark [style*="color: rgb(85, 91, 102)"]{color:#A7B0BC!important}
+.dark [style*="background:#111111"],.dark [style*="background: rgb(17, 17, 17)"]{background:#E6EDF3!important;color:#0E1116!important}
+.dark [style*="solid #111111"],.dark [style*="solid rgb(17, 17, 17)"]{border-color:#5A6472!important}.dark [style*="solid #555B66"],.dark [style*="solid rgb(85, 91, 102)"]{border-color:#5A6472!important}
+.dark.hc{background:#000000!important;color:#FFFFFF!important}.dark.hc [style*="color:#555B66"],.dark.hc [style*="color: rgb(85, 91, 102)"],.dark.hc [style*="color:#111111"],.dark.hc [style*="color: rgb(17, 17, 17)"]{color:#FFFFFF!important}.dark.hc [style*="solid #111111"],.dark.hc [style*="solid rgb(17, 17, 17)"]{border-color:#FFFFFF!important}.dark.hc [style*="background:#FFFFFF"],.dark.hc [style*="background: rgb(255, 255, 255)"]{background:#000000!important}
+.dark :focus-visible{outline-color:#8FA2FF}a:hover{color:#2F4BFF}
+.dark input,.dark textarea{color-scheme:dark}.dark [style*="color:#B42318"],.dark [style*="color: rgb(180, 35, 24)"]{color:#FF8A80!important}
+.b{transition:background .2s}.b:hover{background:#2F4BFF!important}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}.rise{animation:rise .45s ease-out}
+@media(prefers-reduced-motion:reduce){.b{transition:none}.rise{animation:none}}
+@media(max-width:640px){.wrap{padding:20px 20px 48px!important;gap:40px!important}.navr{width:100%;gap:18px!important}.lbl{display:none}#dostepnosc{right:20px!important;top:120px!important;max-width:calc(100% - 40px)!important}.formcard{padding:22px!important}}
+</style>
+</helmet>
+<div class="{{ rootClass }}" style="min-height:1300px;background:#F3F4F6;color:#111111;font-family:'Space Grotesk',sans-serif">
+<a href="#tresc" class="skip">Przejdź do treści</a>
+<div class="wrap" style="position:relative;max-width:1200px;margin:0 auto;padding:32px 40px 64px;box-sizing:border-box;display:flex;flex-direction:column;gap:48px">
+<nav style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;font-size:18px;font-weight:700">
+<a href="Alt.dc.html">Stanisław</a>
+<span class="navr" style="display:flex;gap:24px;flex-wrap:wrap;align-items:center;font-weight:500;font-size:16px"><button type="button" onClick="{{ togglePanel }}" aria-expanded="{{ panelOpen }}" aria-controls="dostepnosc" aria-label="Dostępność" style="display:inline-flex;align-items:center;gap:8px;background:none;border:2px solid currentColor;color:inherit;border-radius:999px;padding:7px 14px;font:inherit;cursor:pointer;line-height:1"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="1.8"></circle><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5M12 14.5l-3 6M12 14.5l3 6"></path></svg><span class="lbl">Dostępność</span></button><a href="Blog.dc.html">Blog</a><a href="Kontakt.dc.html" aria-current="page" class="b" style="background:#111111;color:#FFFFFF;padding:10px 18px;border-radius:999px;line-height:1">Porozmawiajmy →</a></span>
+</nav>
+<sc-if value="{{ panelShow }}" hint-placeholder-val="{{ false }}"><div id="dostepnosc" role="region" aria-label="Ustawienia dostępności" class="rise" style="position:absolute;right:40px;top:88px;z-index:40;width:340px;max-width:calc(100% - 80px);box-sizing:border-box;background:#FFFFFF;border:2px solid #111111;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:16px;font-size:15px;font-weight:500"><div style="display:flex;justify-content:space-between;align-items:center"><span style="font-weight:700;font-size:18px">Dostępność</span><button type="button" aria-label="Zamknij ustawienia dostępności" onClick="{{ togglePanel }}" style="background:none;border:0;color:inherit;font-size:22px;cursor:pointer;padding:4px 8px">×</button></div><div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#555B66">motyw</span><div style="display:flex;gap:8px"><button type="button" onClick="{{ setLight }}" aria-pressed="{{ isLight }}" style="background:{{ isLightBg }};color:{{ isLightFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;flex:1">Jasny</button><button type="button" onClick="{{ setDark }}" aria-pressed="{{ isDark }}" style="background:{{ isDarkBg }};color:{{ isDarkFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;flex:1">Ciemny</button></div></div><div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#555B66">rozmiar tekstu</span><div style="display:flex;gap:8px"><button type="button" onClick="{{ fs0 }}" aria-pressed="{{ isFs0 }}" style="background:{{ isFs0Bg }};color:{{ isFs0Fg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;flex:1;font-size:14px">A</button><button type="button" onClick="{{ fs1 }}" aria-pressed="{{ isFs1 }}" style="background:{{ isFs1Bg }};color:{{ isFs1Fg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;flex:1;font-size:17px">A+</button><button type="button" onClick="{{ fs2 }}" aria-pressed="{{ isFs2 }}" style="background:{{ isFs2Bg }};color:{{ isFs2Fg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;flex:1;font-size:20px">A++</button></div></div><div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#555B66">czytelność</span><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px"><button type="button" onClick="{{ tHc }}" aria-pressed="{{ isHc }}" style="background:{{ isHcBg }};color:{{ isHcFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;">Wysoki kontrast</button><button type="button" onClick="{{ tRm }}" aria-pressed="{{ isRm }}" style="background:{{ isRmBg }};color:{{ isRmFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;">Bez animacji</button><button type="button" onClick="{{ tUl }}" aria-pressed="{{ isUl }}" style="background:{{ isUlBg }};color:{{ isUlFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;">Podkreśl linki</button><button type="button" onClick="{{ tLs }}" aria-pressed="{{ isLs }}" style="background:{{ isLsBg }};color:{{ isLsFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;">Większe odstępy</button></div></div><button type="button" onClick="{{ resetA11y }}" style="align-self:flex-start;background:none;border:0;padding:0;color:#555B66;font-family:'JetBrains Mono',monospace;font-size:13px;text-decoration:underline;cursor:pointer">przywróć domyślne</button></div></sc-if>
+<main id="tresc" tabindex="-1" style="display:flex;flex-direction:column;gap:40px;outline:none">
+<header style="display:flex;flex-direction:column;gap:16px">
+<span style="font-family:'JetBrains Mono',monospace;font-size:14px;color:#555B66">~/stfron/kontakt</span>
+<h1 style="margin:0;font-size:clamp(44px,6vw,80px);line-height:1.05;font-weight:700;letter-spacing:-0.02em">Kontakt</h1>
+<p style="margin:0;font-size:20px;line-height:1.5;color:#555B66;max-width:620px">Opisz krótko proces albo problem. Wrócę z odpowiedzią, co da się z tym zrobić.</p>
+</header>
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
+<div style="flex:1 1 280px;max-width:400px;display:flex;flex-direction:column;gap:16px">
+<div style="background:#FFFFFF;border:2px solid #111111;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#555B66">E-mail</span><button type="button" onClick="{{ copyMail }}" aria-label="Skopiuj: E-mail" style="display:inline-flex;align-items:center;gap:10px;background:none;border:0;padding:0;cursor:pointer;font:inherit;font-size:22px;font-weight:700;color:#111111;text-align:left">[twoj@email.pl]<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V6a2 2 0 0 1 2-2h9"></path></svg></button><span style="color:#555B66;font-size:15px">Kliknij, żeby skopiować adres.</span></div>
+<div style="background:#FFFFFF;border:2px solid #111111;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#555B66">Telefon</span><button type="button" onClick="{{ copyPhone }}" aria-label="Skopiuj: Telefon" style="display:inline-flex;align-items:center;gap:10px;background:none;border:0;padding:0;cursor:pointer;font:inherit;font-size:22px;font-weight:700;color:#111111;text-align:left">[+48 000 000 000]<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V6a2 2 0 0 1 2-2h9"></path></svg></button><span style="color:#555B66;font-size:15px">Kliknij, żeby skopiować numer.</span></div>
+</div>
+<div class="formcard" style="flex:999 1 480px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:2px solid #111111;border-radius:20px;padding:32px">
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}"><form novalidate="" onSubmit="{{ submit }}" aria-label="Formularz kontaktowy" style="display:flex;flex-direction:column;gap:18px"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px"><div style="display:flex;flex-direction:column;gap:6px"><label for="f-name" style="font-weight:600;font-size:16px">Imię <span aria-hidden="true" style="color:#B42318">*</span></label><input id="f-name" name="name" type="text" autocomplete="given-name" required aria-required="true" aria-invalid="{{ inv_name }}" aria-describedby="err-name" value="{{ v_name }}" onChange="{{ c_name }}" style="width:100%;box-sizing:border-box;border:2px solid #111111;border-radius:12px;padding:12px 14px;font:inherit;font-size:17px;background:#FFFFFF;color:#111111"><sc-if value="{{ e_name }}" hint-placeholder-val="{{ false }}"><span id="err-name" style="color:#B42318;font-size:14px">{{ m_name }}</span></sc-if></div><div style="display:flex;flex-direction:column;gap:6px"><label for="f-company" style="font-weight:600;font-size:16px">Nazwa firmy <span style="color:#555B66;font-weight:400">(opcjonalnie)</span></label><input id="f-company" name="company" type="text" autocomplete="organization" aria-invalid="{{ inv_company }}" aria-describedby="err-company" value="{{ v_company }}" onChange="{{ c_company }}" style="width:100%;box-sizing:border-box;border:2px solid #111111;border-radius:12px;padding:12px 14px;font:inherit;font-size:17px;background:#FFFFFF;color:#111111"><sc-if value="{{ e_company }}" hint-placeholder-val="{{ false }}"><span id="err-company" style="color:#B42318;font-size:14px">{{ m_company }}</span></sc-if></div></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px"><div style="display:flex;flex-direction:column;gap:6px"><label for="f-email" style="font-weight:600;font-size:16px">Adres e-mail <span aria-hidden="true" style="color:#B42318">*</span></label><input id="f-email" name="email" type="email" autocomplete="email" required aria-required="true" aria-invalid="{{ inv_email }}" aria-describedby="err-email" value="{{ v_email }}" onChange="{{ c_email }}" style="width:100%;box-sizing:border-box;border:2px solid #111111;border-radius:12px;padding:12px 14px;font:inherit;font-size:17px;background:#FFFFFF;color:#111111"><sc-if value="{{ e_email }}" hint-placeholder-val="{{ false }}"><span id="err-email" style="color:#B42318;font-size:14px">{{ m_email }}</span></sc-if></div><div style="display:flex;flex-direction:column;gap:6px"><label for="f-phone" style="font-weight:600;font-size:16px">Telefon <span aria-hidden="true" style="color:#B42318">*</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required aria-required="true" aria-invalid="{{ inv_phone }}" aria-describedby="err-phone" value="{{ v_phone }}" onChange="{{ c_phone }}" style="width:100%;box-sizing:border-box;border:2px solid #111111;border-radius:12px;padding:12px 14px;font:inherit;font-size:17px;background:#FFFFFF;color:#111111"><sc-if value="{{ e_phone }}" hint-placeholder-val="{{ false }}"><span id="err-phone" style="color:#B42318;font-size:14px">{{ m_phone }}</span></sc-if></div></div><div style="display:flex;flex-direction:column;gap:6px"><label for="f-msg" style="font-weight:600;font-size:16px">Wiadomość <span aria-hidden="true" style="color:#B42318">*</span></label><textarea id="f-msg" name="msg" rows="6" required="" aria-required="true" aria-invalid="{{ inv_msg }}" aria-describedby="err-msg" value="{{ v_msg }}" onChange="{{ c_msg }}" placeholder="Opisz krótko proces albo problem, z którym przychodzisz." style="width:100%;box-sizing:border-box;border:2px solid #111111;border-radius:12px;padding:12px 14px;font:inherit;font-size:17px;background:#FFFFFF;color:#111111;resize:vertical;line-height:1.5"></textarea><sc-if value="{{ e_msg }}" hint-placeholder-val="{{ false }}"><span id="err-msg" style="color:#B42318;font-size:14px">{{ m_msg }}</span></sc-if></div><div style="display:flex;flex-direction:column;gap:6px"><label style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;cursor:pointer"><input id="f-ok" type="checkbox" required="" aria-required="true" aria-invalid="{{ inv_ok }}" aria-describedby="err-ok" checked="{{ v_ok }}" onChange="{{ c_ok }}" style="width:22px;height:22px;margin:1px 0 0;flex:none;accent-color:#2F4BFF"><span>Znam i akceptuję postanowienia <a href="#" style="text-decoration:underline;color:#2F4BFF">polityki prywatności</a>. <span aria-hidden="true" style="color:#B42318">*</span></span></label><sc-if value="{{ e_ok }}" hint-placeholder-val="{{ false }}"><span id="err-ok" style="color:#B42318;font-size:14px">{{ m_ok }}</span></sc-if></div><div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap"><button type="submit" class="b" style="background:#111111;color:#FFFFFF;border:0;border-radius:999px;padding:16px 28px;font:inherit;font-size:18px;font-weight:700;cursor:pointer">Wyślij wiadomość →</button><span style="color:#555B66;font-size:14px"><span aria-hidden="true" style="color:#B42318">*</span> pole wymagane</span></div></form></sc-if>
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}"><div role="status" class="rise" style="display:flex;flex-direction:column;gap:14px;align-items:flex-start"><span style="font-family:'JetBrains Mono',monospace;font-size:14px;color:#2F4BFF;font-weight:600">✓ wiadomość wysłana</span><h2 style="margin:0;font-size:30px;font-weight:700;line-height:1.2">Dziękuję, {{ v_name }}.</h2><p style="margin:0;font-size:18px;line-height:1.6;color:#555B66">Odpiszę na adres {{ v_email }}.</p><button type="button" onClick="{{ reset }}" style="background:none;border:0;padding:0;cursor:pointer;color:#2F4BFF;font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:600;text-decoration:underline">wyślij kolejną wiadomość</button></div></sc-if>
+</div>
+</div>
+</main>
+<footer style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:24px;border-top:2px solid #111111;font-family:'JetBrains Mono',monospace;font-size:13px;color:#555B66"><a href="Alt.dc.html" style="color:#555B66">← strona główna</a><span>© 2026 Stanisław · stfron</span></footer>
+</div>
+<sc-if value="{{ showToast }}" hint-placeholder-val="{{ false }}"><div role="status" class="rise" style="position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:60;background:#05080B;color:#8DF7B5;font-family:'JetBrains Mono',monospace;font-size:14px;padding:12px 18px;border-radius:10px;border:1px solid #2B3642">{{ toastText }}</div></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1300}}'>
+const MAIL = '[twoj@email.pl]';
+const PHONE = '[+48 000 000 000]';
+const EMPTY = { name: '', company: '', email: '', phone: '', msg: '', ok: false };
+// Prototyp: formularz waliduje dane i pokazuje potwierdzenie, ale nic nie wysyła. Wysyłkę podłączymy w Next.js.
+class Component extends DCLogic {
+constructor(...a) {
+super(...a);
+this.state = { a: { dark: false, fs: 0, hc: false, rm: false, ul: false, ls: false }, panel: false, f: Object.assign({}, EMPTY), err: {}, sent: false, toast: '' };
+this.q = null;
+}
+componentDidMount() { this.initA11y(); }
+componentWillUnmount() { clearTimeout(this.q); }
+initA11y() {
+let a = { dark: false, fs: 0, hc: false, rm: false, ul: false, ls: false };
+try { a.dark = !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches); } catch (e) {}
+try { const sv = JSON.parse(window.localStorage.getItem('a11y') || 'null'); if (sv) a = Object.assign(a, sv); } catch (e) {}
+this.setState({ a: a });
+}
+setA(patch) {
+const a = Object.assign({}, this.state.a, patch);
+this.setState({ a: a });
+try { window.localStorage.setItem('a11y', JSON.stringify(a)); } catch (e) {}
+}
+a11yVals() {
+const s = this.state, A = s.a, tv = {};
+const on = (k, v) => { tv[k] = v ? 'true' : 'false'; tv[k + 'Bg'] = v ? '#111111' : 'transparent'; tv[k + 'Fg'] = v ? '#FFFFFF' : '#111111'; };
+on('isLight', !A.dark); on('isDark', A.dark); on('isFs0', A.fs === 0); on('isFs1', A.fs === 1); on('isFs2', A.fs === 2);
+on('isHc', A.hc); on('isRm', A.rm); on('isUl', A.ul); on('isLs', A.ls);
+tv.rootClass = [A.dark ? 'dark' : '', A.hc ? 'hc' : '', A.rm ? 'rm' : '', A.ul ? 'ul' : '', A.ls ? 'ls' : '', A.fs ? 'fs' + A.fs : ''].join(' ').trim();
+tv.panelOpen = s.panel ? 'true' : 'false';
+tv.panelShow = !!s.panel;
+tv.togglePanel = () => this.setState({ panel: !this.state.panel });
+tv.setLight = () => this.setA({ dark: false }); tv.setDark = () => this.setA({ dark: true });
+tv.fs0 = () => this.setA({ fs: 0 }); tv.fs1 = () => this.setA({ fs: 1 }); tv.fs2 = () => this.setA({ fs: 2 });
+tv.tHc = () => this.setA({ hc: !A.hc }); tv.tRm = () => this.setA({ rm: !A.rm }); tv.tUl = () => this.setA({ ul: !A.ul }); tv.tLs = () => this.setA({ ls: !A.ls });
+tv.resetA11y = () => this.setA({ dark: false, fs: 0, hc: false, rm: false, ul: false, ls: false });
+return tv;
+}
+copy(val, what) {
+const done = (ok) => { clearTimeout(this.q); this.setState({ toast: ok ? '✓ skopiowano ' + what : 'skopiuj ręcznie: ' + val }); this.q = setTimeout(() => this.setState({ toast: '' }), 2200); };
+try { navigator.clipboard.writeText(val).then(() => done(true), () => done(false)); } catch (e) { done(false); }
+}
+validate(f) {
+const e = {};
+if (!f.name.trim()) e.name = 'Podaj imię.';
+if (!f.email.trim()) e.email = 'Podaj adres e-mail.';
+else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.trim())) e.email = 'Ten adres e-mail wygląda na niepoprawny.';
+if (!f.phone.trim()) e.phone = 'Podaj numer telefonu.';
+else if (!/^[+0-9 ()-]{7,}$/.test(f.phone.trim())) e.phone = 'Ten numer wygląda na niepoprawny.';
+if (!f.msg.trim()) e.msg = 'Napisz kilka słów o swojej sprawie.';
+if (!f.ok) e.ok = 'Zaakceptuj politykę prywatności, żeby wysłać wiadomość.';
+return e;
+}
+renderVals() {
+const s = this.state, tv = this.a11yVals();
+const set = (k, v) => { const f = Object.assign({}, this.state.f, { [k]: v }); const err = Object.assign({}, this.state.err); delete err[k]; this.setState({ f: f, err: err }); };
+['name', 'company', 'email', 'phone', 'msg'].forEach((k) => { tv['v_' + k] = s.f[k]; tv['c_' + k] = (ev) => set(k, ev.target.value); });
+tv.v_ok = !!s.f.ok; tv.c_ok = (ev) => set('ok', ev.target.checked);
+['name', 'email', 'phone', 'msg', 'ok', 'company'].forEach((k) => { tv['e_' + k] = !!s.err[k]; tv['m_' + k] = s.err[k] || ''; tv['inv_' + k] = s.err[k] ? 'true' : 'false'; });
+tv.submit = (ev) => {
+if (ev && ev.preventDefault) ev.preventDefault();
+const err = this.validate(this.state.f);
+this.setState({ err: err });
+if (Object.keys(err).length) { const first = ['name', 'email', 'phone', 'msg', 'ok'].find((k) => err[k]); try { const el = document.getElementById('f-' + first); if (el) el.focus(); } catch (e) {} return; }
+this.setState({ sent: true });
+};
+tv.reset = () => this.setState({ f: Object.assign({}, EMPTY), err: {}, sent: false });
+tv.sent = s.sent; tv.notSent = !s.sent;
+tv.copyMail = () => this.copy(MAIL, 'adres'); tv.copyPhone = () => this.copy(PHONE, 'numer');
+tv.showToast = !!s.toast; tv.toastText = s.toast || '';
+return tv;
+}
+}
+</script>
+</body>
+</html>

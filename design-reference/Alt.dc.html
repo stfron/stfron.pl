@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Stanisław (stfron) – oprogramowanie dla firm</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+html,body{scroll-behavior:smooth}
+section[id],div[id]{scroll-margin-top:24px}
+a{color:#111111;text-decoration:none}
+:focus-visible{outline:3px solid #2F4BFF;outline-offset:4px;border-radius:8px}
+#rozmowa :focus-visible{outline-color:#FFFFFF}
+.skip{position:absolute;left:16px;top:-80px;z-index:80;background:#111111;color:#FFFFFF!important;padding:12px 18px;border-radius:10px}.skip:focus{top:16px}
+.fs1{zoom:1.15}.fs2{zoom:1.3}
+.ul a{text-decoration:underline!important;text-underline-offset:4px}
+.ls p,.ls [style*="line-height:1.45"],.ls [style*="line-height: 1.45"],.ls [style*="line-height:1.5"],.ls [style*="line-height: 1.5"]{line-height:1.85!important;letter-spacing:.03em!important;word-spacing:.08em!important}
+.rm *,.rm *::before,.rm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.hc [style*="color:#555B66"],.hc [style*="color: rgb(85, 91, 102)"]{color:#111111!important}.hc [style*="color:#E3E8FF"],.hc [style*="color: rgb(227, 232, 255)"]{color:#FFFFFF!important}
+.dark{background:#0E1116!important;color:#E6EDF3!important}.dark a{color:#E6EDF3}.dark a:hover{color:#8FA2FF}
+.dark [style*="background:#FFFFFF"],.dark [style*="background: rgb(255, 255, 255)"]{background:#161B22!important}.dark [style*="background:#E8EAEE"],.dark [style*="background: rgb(232, 234, 238)"]{background:#21262D!important}
+.dark [style*="color:#111111"],.dark [style*="color: rgb(17, 17, 17)"]{color:#E6EDF3!important}.dark [style*="color:#555B66"],.dark [style*="color: rgb(85, 91, 102)"]{color:#A7B0BC!important}
+.dark [style*="background:#111111"],.dark [style*="background: rgb(17, 17, 17)"]{background:#E6EDF3!important;color:#0E1116!important}
+.dark [style*="solid #111111"],.dark [style*="solid rgb(17, 17, 17)"]{border-color:#5A6472!important}.dark [style*="solid #555B66"],.dark [style*="solid rgb(85, 91, 102)"]{border-color:#5A6472!important}
+.dark.hc{background:#000000!important;color:#FFFFFF!important}.dark.hc [style*="color:#555B66"],.dark.hc [style*="color: rgb(85, 91, 102)"],.dark.hc [style*="color:#111111"],.dark.hc [style*="color: rgb(17, 17, 17)"]{color:#FFFFFF!important}.dark.hc [style*="solid #111111"],.dark.hc [style*="solid rgb(17, 17, 17)"]{border-color:#FFFFFF!important}.dark.hc [style*="background:#FFFFFF"],.dark.hc [style*="background: rgb(255, 255, 255)"]{background:#000000!important}
+.dark :focus-visible{outline-color:#8FA2FF}a:hover{color:#2F4BFF}
+.t{transition:transform .2s}.t:hover{transform:translateY(-6px)}
+.b{transition:background .2s}.b:hover{background:#2F4BFF!important}
+@keyframes pop{from{opacity:0;transform:scale(.94) translateY(12px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.pop{animation:pop .3s ease-out}.rise{animation:rise .45s ease-out}
+@keyframes blink{50%{opacity:0}}
+.caret{animation:blink 1s steps(1) infinite}
+@media(prefers-reduced-motion:reduce){html,body{scroll-behavior:auto}.t,.b{transition:none}.pop,.rise,.caret{animation:none}}
+@media(max-width:640px){.wrap{padding:20px 20px 48px!important;gap:40px!important}.navr{width:100%;gap:18px!important}.lbl{display:none}#rozmowa,.cta2{padding:32px 22px!important;border-radius:22px!important}#dostepnosc{right:20px!important;top:120px!important;max-width:calc(100% - 40px)!important}}
+.mob{display:none}@media(max-width:640px){.mob{display:inline}.hero{height:6.9em;overflow:hidden}.slider{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px!important;margin:0 -20px;padding:4px 20px 12px;scroll-padding:0 20px;scrollbar-width:none;flex:1 1 100%!important}.slider::-webkit-scrollbar{display:none}.slider>*{flex:0 0 84%;scroll-snap-align:start}.slider .t:hover{transform:none}}
+</style>
+</helmet>
+<div class="{{ rootClass }}" style="min-height:1200px;background:#F3F4F6;color:#111111;font-family:'Space Grotesk',sans-serif">
+<a href="#tresc" class="skip">Przejdź do treści</a>
+<div class="wrap" style="position:relative;max-width:1200px;margin:0 auto;padding:32px 40px 64px;box-sizing:border-box;display:flex;flex-direction:column;gap:56px">
+<nav style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;font-size:18px;font-weight:700">
+<span>Stanisław</span>
+<span class="navr" style="display:flex;gap:24px;flex-wrap:wrap;align-items:center;font-weight:500;font-size:16px"><button type="button" onClick="{{ togglePanel }}" aria-expanded="{{ panelOpen }}" aria-controls="dostepnosc" aria-label="Dostępność" style="display:inline-flex;align-items:center;gap:8px;background:none;border:2px solid currentColor;color:inherit;border-radius:999px;padding:7px 14px;font:inherit;cursor:pointer;line-height:1"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="1.8"></circle><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5M12 14.5l-3 6M12 14.5l3 6"></path></svg><span class="lbl">Dostępność</span></button><a href="Blog.dc.html">Blog</a><a href="Kontakt.dc.html" class="b" style="background:#111111;color:#FFFFFF;padding:10px 18px;border-radius:999px;line-height:1">Porozmawiajmy →</a></span>
+</nav>
+<sc-if value="{{ panelShow }}" hint-placeholder-val="{{ false }}"><div id="dostepnosc" role="region" aria-label="Ustawienia dostępności" class="rise" style="position:absolute;right:40px;top:88px;z-index:40;width:340px;max-width:calc(100% - 80px);box-sizing:border-box;background:#FFFFFF;border:2px solid #111111;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:16px;font-size:15px;font-weight:500"><div style="display:flex;justify-content:space-between;align-items:center"><span style="font-weight:700;font-size:18px">Dostępność</span><button type="button" aria-label="Zamknij ustawienia dostępności" onClick="{{ togglePanel }}" style="background:none;border:0;color:inherit;font-size:22px;cursor:pointer;padding:4px 8px">×</button></div><div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#555B66">motyw</span><div style="display:flex;gap:8px"><button type="button" onClick="{{ setLight }}" aria-pressed="{{ isLight }}" style="background:{{ isLightBg }};color:{{ isLightFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;flex:1">Jasny</button><button type="button" onClick="{{ setDark }}" aria-pressed="{{ isDark }}" style="background:{{ isDarkBg }};color:{{ isDarkFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;flex:1">Ciemny</button></div></div><div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#555B66">rozmiar tekstu</span><div style="display:flex;gap:8px"><button type="button" onClick="{{ fs0 }}" aria-pressed="{{ isFs0 }}" style="background:{{ isFs0Bg }};color:{{ isFs0Fg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;flex:1;font-size:14px">A</button><button type="button" onClick="{{ fs1 }}" aria-pressed="{{ isFs1 }}" style="background:{{ isFs1Bg }};color:{{ isFs1Fg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;flex:1;font-size:17px">A+</button><button type="button" onClick="{{ fs2 }}" aria-pressed="{{ isFs2 }}" style="background:{{ isFs2Bg }};color:{{ isFs2Fg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;flex:1;font-size:20px">A++</button></div></div><div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#555B66">czytelność</span><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px"><button type="button" onClick="{{ tHc }}" aria-pressed="{{ isHc }}" style="background:{{ isHcBg }};color:{{ isHcFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;">Wysoki kontrast</button><button type="button" onClick="{{ tRm }}" aria-pressed="{{ isRm }}" style="background:{{ isRmBg }};color:{{ isRmFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;">Bez animacji</button><button type="button" onClick="{{ tUl }}" aria-pressed="{{ isUl }}" style="background:{{ isUlBg }};color:{{ isUlFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;">Podkreśl linki</button><button type="button" onClick="{{ tLs }}" aria-pressed="{{ isLs }}" style="background:{{ isLsBg }};color:{{ isLsFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;">Większe odstępy</button></div></div><button type="button" onClick="{{ resetA11y }}" style="align-self:flex-start;background:none;border:0;padding:0;color:#555B66;font-family:'JetBrains Mono',monospace;font-size:13px;text-decoration:underline;cursor:pointer">przywróć domyślne</button></div></sc-if>
+<main id="tresc" tabindex="-1" style="display:flex;flex-direction:column;gap:56px;outline:none">
+<header style="display:flex;flex-direction:column;gap:24px">
+<h1 class="hero" style="margin:0;font-size:clamp(40px,6vw,80px);line-height:1.14;font-weight:700;letter-spacing:-0.02em"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Zastępuję Excele aplikacjami. Automatyzuję procesy. Projektuję architekturę.</span><span aria-hidden="true" class="typed" style="display:block;min-height:1.14em">{{ typed }}<span class="caret" style="display:inline-block;width:0.06em;height:0.85em;background:#2F4BFF;margin-left:6px;vertical-align:-0.05em"></span></span>Każdy mój projekt możesz <span style="display:inline-block;background:#2F4BFF;color:#FFFFFF;padding:0.04em 0.24em 0.1em;margin:0.08em 0;line-height:1;border-radius:0.18em">zobaczyć</span> tutaj.</h1>
+<p style="margin:0;font-size:20px;line-height:1.5;color:#555B66;max-width:560px">Od ponad 3 lat tworzę oprogramowanie dla firm z branży osłon okiennych. Projekty prowadzę samodzielnie: od pierwszej rozmowy po wdrożenie i utrzymanie.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><a href="Kontakt.dc.html" class="b" style="background:#111111;color:#FFFFFF;padding:16px 26px;border-radius:999px;font-size:18px;font-weight:700">Porozmawiajmy →</a><a href="#projekty" style="border:2px solid #111111;padding:14px 24px;border-radius:999px;font-size:18px;font-weight:700">Zobacz projekty</a></div>
+</header>
+<section id="projekty" style="display:flex;flex-direction:column;gap:24px">
+<h2 style="margin:0;font-size:20px;font-family:'JetBrains Mono',monospace;font-weight:600">Projekty demonstracyjne</h2><span class="mob" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#555B66">przesuń w bok →</span>
+<div class="slider" tabindex="0" role="region" aria-label="Projekty demonstracyjne, przewijane w poziomie" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
+<article class="t" style="display:flex;flex-direction:column;background:#FFFFFF;border:2px solid #111111;border-radius:20px;overflow:hidden">
+<div style="position:relative;height:190px;background:#2F4BFF;overflow:hidden">
+<div style="position:absolute;left:28px;top:32px;right:-24px;bottom:-30px;background:#FFFFFF;border-radius:14px 0 0 0;padding:16px;display:flex;flex-direction:column;gap:10px"><span style="height:10px;width:35%;background:#111111;border-radius:5px"></span><span style="height:8px;width:70%;background:#D5D8DE;border-radius:4px"></span><span style="height:8px;width:55%;background:#D5D8DE;border-radius:4px"></span><span style="height:46px;width:80%;background:#2F4BFF;border-radius:8px;opacity:.15"></span></div>
+</div>
+<div style="padding:20px 22px 24px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#555B66">01 · Next.js · Laravel</span><span style="font-size:30px;font-weight:700">CRM</span><span style="color:#555B66;line-height:1.45">Szanse sprzedażowe nie giną w lejku: etapy, przypomnienia i szybki wgląd w to, co wymaga ruchu.</span><button type="button" class="b" onClick="{{ open0 }}" style="align-self:flex-start;margin-top:12px;background:#111111;color:#FFFFFF;border:0;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:14px;padding:10px 18px;border-radius:999px">&gt;_ uruchom demo</button></div>
+</article>
+<article class="t" style="display:flex;flex-direction:column;background:#FFFFFF;border:2px solid #111111;border-radius:20px;overflow:hidden">
+<div style="position:relative;height:190px;background:#FFD23F;overflow:hidden">
+<span style="position:absolute;right:-30px;top:-40px;width:150px;height:150px;border-radius:50%;background:#111111"></span>
+<div style="position:absolute;left:28px;top:34px;width:58%;height:110px;box-sizing:border-box;background:#FFFFFF;border:2px solid #111111;border-radius:14px;display:flex;align-items:flex-end;gap:8px;padding:14px"><span style="flex:1;height:40%;background:#111111;border-radius:4px"></span><span style="flex:1;height:75%;background:#111111;border-radius:4px"></span><span style="flex:1;height:55%;background:#111111;border-radius:4px"></span><span style="flex:1;height:90%;background:#2F4BFF;border-radius:4px"></span></div>
+</div>
+<div style="padding:20px 22px 24px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#555B66">02 · Laravel · PHP · Filament</span><span style="font-size:30px;font-weight:700">Panel administratora</span><span style="color:#555B66;line-height:1.45">Dane firmy w jednym miejscu: zgłoszenia, użytkownicy i statusy, z rolami i uprawnieniami.</span><button type="button" class="b" onClick="{{ open1 }}" style="align-self:flex-start;margin-top:12px;background:#111111;color:#FFFFFF;border:0;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:14px;padding:10px 18px;border-radius:999px">&gt;_ uruchom demo</button></div>
+</article>
+<article class="t" style="display:flex;flex-direction:column;background:#FFFFFF;border:2px solid #111111;border-radius:20px;overflow:hidden">
+<div style="position:relative;height:190px;background:#111111;overflow:hidden">
+<div style="position:absolute;right:24px;top:28px;display:grid;grid-template-columns:repeat(4,40px);gap:10px"><span style="height:40px;border-radius:10px;background:#2F4BFF"></span><span style="height:40px;border-radius:10px;background:#FFFFFF"></span><span style="height:40px;border-radius:10px;background:#2B3642"></span><span style="height:40px;border-radius:10px;background:#2F4BFF"></span><span style="height:40px;border-radius:10px;background:#2B3642"></span><span style="height:40px;border-radius:10px;background:#2F4BFF"></span><span style="height:40px;border-radius:10px;background:#FFFFFF"></span><span style="height:40px;border-radius:10px;background:#2B3642"></span></div>
+</div>
+<div style="padding:20px 22px 24px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#555B66">03 · C# · Next.js</span><span style="font-size:30px;font-weight:700">Automat zapytań</span><span style="color:#555B66;line-height:1.45">Zapytanie z formularza trafia do kolejki, jest kategoryzowane i przypisywane, a zespół dostaje powiadomienie.</span><button type="button" class="b" onClick="{{ open2 }}" style="align-self:flex-start;margin-top:12px;background:#111111;color:#FFFFFF;border:0;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:14px;padding:10px 18px;border-radius:999px">&gt;_ uruchom demo</button></div>
+</article>
+</div>
+</section>
+<section id="o-mnie" style="display:flex;flex-direction:column;gap:24px">
+<h2 style="margin:0;font-size:20px;font-family:'JetBrains Mono',monospace;font-weight:600">O mnie</h2><span class="mob" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#555B66">przesuń w bok →</span>
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start"><div style="flex:1 1 280px;max-width:360px;display:flex;flex-direction:column;gap:12px"><div role="img" aria-label="Miejsce na zdjęcie" style="aspect-ratio:4 / 5;border:2px dashed #555B66;border-radius:20px;display:flex;align-items:center;justify-content:center;color:#555B66;font-family:'JetBrains Mono',monospace;font-size:14px">[Twoje zdjęcie]</div><span style="font-size:24px;font-weight:700">Stanisław</span><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#555B66">stfron</span></div><div class="slider" tabindex="0" role="region" aria-label="O mnie, przewijane w poziomie" style="flex:999 1 560px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px"><div style="background:#FFFFFF;border:2px solid #111111;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-size:21px;font-weight:700;line-height:1.25">Brownfield i greenfield</h3><p style="margin:0;color:#555B66;line-height:1.5">Zaczynałem od rozwijania istniejących projektów w e-commerce i branży osłon okiennych. Z czasem przebudowałem je w nowe systemy, które się skalują i są proste w utrzymaniu.</p><a href="Wpis-legacy.dc.html" style="margin-top:auto;font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:600;color:#2F4BFF">Jak wyprowadziłem projekt legacy na prostą →</a></div><div style="background:#FFFFFF;border:2px solid #111111;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-size:21px;font-weight:700;line-height:1.25">Aktualne technologie</h3><p style="margin:0;color:#555B66;line-height:1.5">Zaktualizowałem projekt z PHP 5.6 do 8.2. Pilnuję, żeby projekty, które prowadzę, nie zostawały na wersjach bez wsparcia.</p><a href="Wpis-php.dc.html" style="margin-top:auto;font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:600;color:#2F4BFF">Z PHP 5.6 do 8.2: jak przeprowadziłem migrację →</a></div><div style="background:#FFFFFF;border:2px solid #111111;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-size:21px;font-weight:700;line-height:1.25">AI w codziennej pracy</h3><p style="margin:0;color:#555B66;line-height:1.5">Wdrożyłem agenta AI, który sam dodaje produkty do koszyka. Na co dzień AI jest stałą częścią mojej pracy.</p><a href="Wpis-ai.dc.html" style="margin-top:auto;font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:600;color:#2F4BFF">Agent AI, który sam dodaje produkty do koszyka →</a></div><div style="background:#FFFFFF;border:2px solid #111111;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-size:21px;font-weight:700;line-height:1.25">Kontakt z klientem</h3><p style="margin:0;color:#555B66;line-height:1.5">Biorę udział w spotkaniach jako specjalista techniczny.</p><sc-if value="{{ ex4 }}" hint-placeholder-val="{{ false }}"><p style="margin:0;color:#555B66;line-height:1.5">Klient wie, co się dzieje na każdym etapie: od zgłoszenia problemu, przez planowanie, implementację i wdrożenie, po prezentację gotowego rozwiązania.</p></sc-if><button type="button" onClick="{{ tg4 }}" aria-expanded="{{ ex4A }}" style="margin-top:auto;align-self:flex-start;background:none;border:0;padding:0;cursor:pointer;color:#2F4BFF;font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:600">{{ ex4L }}</button></div><div style="background:#FFFFFF;border:2px solid #111111;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-size:21px;font-weight:700;line-height:1.25">Praca w zespole</h3><p style="margin:0;color:#555B66;line-height:1.5">Analizuję wymagania klientów i ustalam sposób realizacji z PM-em.</p><sc-if value="{{ ex5 }}" hint-placeholder-val="{{ false }}"><p style="margin:0;color:#555B66;line-height:1.5">Oprócz własnych zadań przydzielam zadania innym osobom w zespole i nadzoruję ich wykonanie.</p></sc-if><button type="button" onClick="{{ tg5 }}" aria-expanded="{{ ex5A }}" style="margin-top:auto;align-self:flex-start;background:none;border:0;padding:0;cursor:pointer;color:#2F4BFF;font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:600">{{ ex5L }}</button></div><div style="background:#FFFFFF;border:2px solid #111111;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-size:21px;font-weight:700;line-height:1.25">Wdrożenia i utrzymanie</h3><p style="margin:0;color:#555B66;line-height:1.5">Po wdrożeniu dalej odpowiadam za serwery, aktualizacje i poprawki.</p><sc-if value="{{ ex6 }}" hint-placeholder-val="{{ false }}"><ul style="margin:0;padding-left:20px;color:#555B66;line-height:1.5;display:flex;flex-direction:column;gap:4px"><li>aktualizuję środowiska deweloperskie i produkcyjne,</li><li>zarządzam serwerami przez narzędzia takie jak Ploi,</li><li>wdrażam zmiany przez CI/CD, w skonteneryzowanych środowiskach,</li><li>monitoruję działanie serwerów i reaguję, gdy pojawia się problem,</li><li>po wdrożeniu zostaję przy projekcie: poprawki, aktualizacje i dalszy rozwój.</li></ul></sc-if><button type="button" onClick="{{ tg6 }}" aria-expanded="{{ ex6A }}" style="margin-top:auto;align-self:flex-start;background:none;border:0;padding:0;cursor:pointer;color:#2F4BFF;font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:600">{{ ex6L }}</button></div></div></div>
+</section>
+<section style="display:flex;gap:48px;flex-wrap:wrap">
+<div id="stack" style="flex:1 1 360px;display:flex;flex-direction:column;gap:16px"><h2 style="margin:0;font-size:20px;font-family:'JetBrains Mono',monospace;font-weight:600">Stack</h2><span style="display:flex;gap:10px;flex-wrap:wrap;font-family:'JetBrains Mono',monospace;font-size:15px"><span style="display:inline-flex;align-items:center;gap:8px;border:2px solid #111111;padding:6px 14px 6px 10px;border-radius:999px"><svg width="22" height="22" viewBox="0 0 128 128" aria-hidden="true"><defs><linearGradient id="icNxA" x1="109" x2="144.5" y1="116.5" y2="160.5" gradientTransform="scale(.71111)" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"></stop><stop offset="1" stop-color="#fff" stop-opacity="0"></stop></linearGradient><linearGradient id="icNxB" x1="121" x2="120.799" y1="54" y2="106.875" gradientTransform="scale(.71111)" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"></stop><stop offset="1" stop-color="#fff" stop-opacity="0"></stop></linearGradient></defs><circle cx="64" cy="64" r="64" fill="#000000"></circle><path fill="url(#icNxA)" d="M106.317 112.014L49.167 38.4H38.4v51.179h8.614v-40.24l52.54 67.884a64 64 0 0 0 6.763-5.209"></path><path fill="url(#icNxB)" d="M81.778 38.4h8.533v51.2h-8.533z"></path></svg>Next.js</span><span style="display:inline-flex;align-items:center;border:2px solid #111111;padding:6px 14px;border-radius:999px"><svg role="img" aria-label="Filament" width="84" height="20" viewBox="0 50 128 30"><path fill="#EFAF5D" d="M11.059 51.213q-1.226 0-2.352.295a5.8 5.8 0 0 0-2.053.992q-.927.698-1.613 1.89q-.687 1.195-1.05 2.977l-.452 2.186H.795L0 63.336h2.748l-.041.193l-.217 1.037l-.105.51q-.265 1.27-.48 2.313l-.348 1.68q-.431 2.085-.787 3.775a452 452 0 0 0-.721 3.488h4.933q.381-1.8.729-3.48q.29-1.402.648-3.106l.147-.693l1.181-5.717h4.53l.795-3.783H8.277l.149-.748l.166-.832q.265-1.294.96-1.942q.696-.646 1.92-.648a5.7 5.7 0 0 1 1.374.168q.68.168 1.293.47l1.191-4.035a7.6 7.6 0 0 0-1.234-.412a13 13 0 0 0-3.037-.361m20.609.035l-5.033.436q-.414 2.017-.828 4.02q-.42 2.028-.86 4.05l-1.92 9.314q-.447 2.086-.795 3.776q-.36 1.745-.728 3.488h4.95q.737-3.644 1.505-7.28l1.937-9.314q.48-2.32.918-4.414q.44-2.092.854-4.076m-10.91.117q-1.345 0-2.278.588q-.93.588-1.207 1.934q-.291 1.479.381 2.277q.673.798 2.002.799q1.362 0 2.278-.512t1.207-1.976q.26-1.278-.389-2.194q-.648-.915-1.994-.916m103.633 1.85l-5.065.89l-.672 3.229l-.42 2.004l-.045.215h-2.671l-.795 3.783h2.68l-.02.102l-.06.292q-.265 1.305-.507 2.438q-.24 1.136-.453 2.187q-.216 1.05-.449 2.143q-.445 2.136.102 3.531a3.82 3.82 0 0 0 1.879 2.076q1.332.68 3.251.682a8 8 0 0 0 1.291-.11a11 11 0 0 0 1.301-.286q.605-.177.951-.412l.53-4.12q-.645.456-1.283.641a4.2 4.2 0 0 1-1.166.184q-1.21 0-1.649-.84q-.436-.84-.09-2.455l1.25-6.053h4.924l.795-3.783h-4.932l.034-.158l.207-.983l.064-.314q.257-1.236.504-2.405q.248-1.168.514-2.478M40.22 59.1q-.845 0-1.73.1a21 21 0 0 0-1.731.269a32 32 0 0 0-1.606.361q-.761.193-1.357.395l-.78 4.406a20 20 0 0 1 1.583-.613q.77-.261 1.498-.438a14 14 0 0 1 1.398-.27q.631-.09 1.268-.091q1.157 0 1.902.31q.745.312 1.035.875t.125 1.319l-5.181.824q-1.027.15-1.979.445a7 7 0 0 0-1.738.799a4.8 4.8 0 0 0-1.342 1.295q-.555.79-.803 1.967q-.33 1.529.084 2.824a4.04 4.04 0 0 0 1.473 2.078q1.06.78 2.633.781q.993 0 1.853-.295a5.4 5.4 0 0 0 1.598-.873a6.6 6.6 0 0 0 1.35-1.472h.38l-.217 2.236h4.272q.348-1.614.639-3.01l.554-2.656l.297-1.412l.381-1.807q.181-.866.348-1.707q.448-2.050-.149-3.539q-.596-1.488-2.136-2.295T40.22 59.1m21.11 0a6.1 6.1 0 0 0-2.194.402a7.4 7.4 0 0 0-1.938 1.102q-.886.697-1.498 1.554h-.414l.348-2.857l-4.172.252a667 667 0 0 1-.844 4.06a377 377 0 0 0-.777 3.776l-.348 1.68q-.447 2.085-.795 3.775q-.36 1.745-.728 3.488h4.949q.365-1.8.713-3.463l.744-3.547l.713-3.48q.53-.623 1.066-1.112a4.8 4.8 0 0 1 1.127-.773a2.8 2.8 0 0 1 1.25-.285q1.16 0 1.48.916q.324.915.008 2.43l-.478 2.32a668 668 0 0 0-.729 3.531l-.712 3.463h4.933l.736-3.488s.79-3.77 1.176-5.658l.317-1.504l.035-.04q.354-.39.717-.728l.181-.166a5.2 5.2 0 0 1 1.135-.781a2.76 2.76 0 0 1 1.25-.295q1.158 0 1.48.916q.323.915.008 2.43l-.478 2.32q-.354 1.77-.72 3.539q-.34 1.639-.722 3.455h4.95q.363-1.8.713-3.48q.347-1.682.794-3.784q.2-.975.39-1.882l.339-1.614q.63-2.940-.398-4.707q-1.025-1.765-3.560-1.765a6 6 0 0 0-2.2.412a7.94 7.94 0 0 0-3.51 2.715h-.363l-.026-.133q-.26-1.266-1.06-2.020q-1.035-.974-2.889-.974m25.349 0q-2.318 0-4.123 1t-2.996 2.816t-1.688 4.254q-.597 2.959.223 5.111a6.37 6.37 0 0 0 2.814 3.32q1.995 1.17 4.975 1.169q1.174 0 2.193-.15a13 13 0 0 0 1.797-.388q.778-.236 1.225-.505l.662-4.270a8 8 0 0 1-1.557.664a11.4 11.4 0 0 1-1.697.387q-.852.126-1.547.125q-1.59 0-2.682-.53q-1.093-.53-1.564-1.597q-.315-.713-.28-1.674l.002-.066H92.57l.082-.229q.12-.347.225-.713q.141-.486.273-1.040q.563-2.304-.017-4.036q-.578-1.733-2.217-2.691q-1.640-.96-4.236-.957m21.097 0a6.4 6.4 0 0 0-2.26.402a7.4 7.4 0 0 0-1.978 1.102a7.5 7.5 0 0 0-1.508 1.554h-.412l.348-2.857l-4.172.252q-.431 2.1-.846 4.068a503 503 0 0 0-.777 3.768l-.348 1.680c-.505 2.422-1.523 7.263-1.523 7.263h4.949l.713-3.455l.746-3.555l.71-3.48q.53-.623 1.085-1.112q.554-.487 1.158-.773q.605-.285 1.317-.285q1.308 0 1.656.916q.347.915.015 2.430l-.48 2.320c-.238 1.177-.72 3.531-.72 3.531l-.72 3.463h4.95l.736-3.488s.495-2.385.772-3.776q.214-.975.404-1.882l.34-1.614q.612-2.940-.43-4.707q-1.043-1.765-3.725-1.765m-88.7.42l-2.415.093l-.303 1.082l-.007.047a.43.43 0 0 0 .164.397l1.672 1.164l-1.956.13c-.153.01-.282.136-.32.307l-.148.682l-.008.047a.43.43 0 0 0 .166.396l1.67 1.164l-1.953.131c-.154.01-.285.135-.323.307l-.148.681l-.008.047a.43.43 0 0 0 .166.397l1.67 1.164l-1.953.13c-.153.011-.283.136-.32.307l-.15.682l-.009.047a.43.43 0 0 0 .166.396l1.67 1.164l-1.953.131c-.153.01-.283.135-.32.307l-.148.682l-.008.046a.43.43 0 0 0 .164.397l1.672 1.164l-1.953.13c-.154.011-.285.136-.323.307l-.676 2.686h2.188l.342-1.46l2.74-.243c.153-.01.283-.135.32-.307l.149-.681l.008-.047a.42.42 0 0 0-.166-.395l-1.67-1.166l1.953-.13c.153-.011.285-.136.322-.307l.148-.682l.008-.047a.42.42 0 0 0-.166-.394l-1.67-1.166l1.953-.131c.154-.01.283-.135.32-.307l.151-.681l.006-.047a.42.42 0 0 0-.164-.395l-1.672-1.166l1.955-.13c.154-.011.283-.136.32-.307l.149-.682l.008-.047a.42.42 0 0 0-.166-.394l-1.67-1.166l1.953-.131c.153-.01.285-.135.322-.307l.149-.682l.007-.047a.42.42 0 0 0-.166-.394l-2.212-1.557zm67.702 3.126q1.34 0 1.903 1.11q.444.876.322 1.982l-.02.145l-5.982.127l.05-.147q.27-.774.647-1.35q.63-.959 1.432-1.413a3.3 3.3 0 0 1 1.648-.454m-45.566 5.346l-.563 2.692a6.3 6.3 0 0 1-1.017 1.16q-.555.487-1.16.748q-.604.26-1.2.26q-.827 0-1.308-.512q-.48-.513-.315-1.438q.117-.588.465-.959a2.3 2.3 0 0 1 .877-.572q.53-.2 1.176-.351a32 32 0 0 0 1.572-.38q.58-.16.91-.32t.563-.328"></path></svg></span></span></div>
+<div id="kontakt" style="flex:1 1 360px;display:flex;flex-direction:column;gap:16px"><h2 style="margin:0;font-size:20px;font-family:'JetBrains Mono',monospace;font-weight:600">Kontakt</h2><span style="display:flex;gap:24px;flex-wrap:wrap;font-size:20px;font-weight:700"><a href="#">GitHub</a><a href="#">LinkedIn</a><a href="#">CV (PDF)</a><button type="button" onClick="{{ copyMail }}" aria-label="Skopiuj adres e-mail" style="background:none;border:0;padding:0;cursor:pointer;font:inherit;color:#111111;display:inline-flex;align-items:center;gap:8px">[twoj@email.pl]<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V6a2 2 0 0 1 2-2h9"></path></svg></button></span></div>
+</section>
+<section id="rozmowa" style="background:#2F4BFF;color:#FFFFFF;border-radius:28px;padding:48px 40px;display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between"><div style="flex:1 1 420px;display:flex;flex-direction:column;gap:12px"><h2 style="margin:0;font-size:clamp(30px,4vw,48px);line-height:1.1;font-weight:700">Masz proces, który <svg role="img" aria-label="zjada" viewBox="-20 0 400 140" style="height:1.12em;width:auto;vertical-align:-0.24em;overflow:visible"><defs><mask id="biteCta" maskUnits="userSpaceOnUse" x="-20" y="0" width="400" height="140"><rect x="-20" width="400" height="140" fill="#FFFFFF"></rect><circle cx="150" cy="126" r="17" fill="#000000"></circle><circle cx="174" cy="120" r="25" fill="#000000"></circle><circle cx="198" cy="122" r="23" fill="#000000"></circle><circle cx="226" cy="124" r="34" fill="#000000"></circle><circle cx="258" cy="126" r="31" fill="#000000"></circle><circle cx="286" cy="128" r="22" fill="#000000"></circle><circle cx="306" cy="131" r="15" fill="#000000"></circle></mask></defs><text x="8" y="112" textLength="330" lengthAdjust="spacingAndGlyphs" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="128" fill="#FFFFFF" mask="url(#biteCta)">zjada</text><g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.8" stroke-linejoin="round" transform="translate(0 -22)"><polygon points="164.6,138.5 164.0,140.9 162.9,142.2 160.6,141.5 159.4,138.8 161.0,137.7"></polygon><polygon points="170.2,134.6 175.6,133.4 177.3,137.1 173.7,140.0 168.4,140.1"></polygon><polygon points="165.8,154.8 167.4,153.1 169.2,154.2 167.6,156.3"></polygon><polygon points="187.0,162.0 186.0,163.2 184.7,161.8 185.8,160.9"></polygon><polygon points="198.8,137.4 197.7,139.7 195.8,139.2 195.1,136.6 197.1,136.4"></polygon><polygon points="202.0,133.1 210.5,131.2 211.2,137.9 203.1,138.6"></polygon><polygon points="216.1,139.0 218.6,139.3 220.5,142.0 216.8,144.1 213.7,141.2"></polygon><polygon points="228.1,145.0 220.8,141.6 222.4,135.8 228.4,133.6 232.4,139.0"></polygon><polygon points="214.2,149.2 216.9,153.0 213.0,156.2 209.2,153.8 209.9,150.3"></polygon><polygon points="225.3,156.9 225.4,159.1 223.8,160.0 221.2,158.1 222.8,156.0"></polygon><polygon points="204.4,167.1 203.2,166.7 203.0,165.2 203.9,164.8 205.4,165.2 204.9,166.8"></polygon><polygon points="232.7,171.3 231.1,171.0 231.1,169.1 233.2,168.7 233.8,170.1"></polygon><polygon points="243.7,142.7 242.3,139.9 244.0,136.4 247.4,136.9 250.9,138.9 247.0,142.5"></polygon><polygon points="269.4,146.1 266.3,147.3 263.7,144.5 266.2,140.6 269.2,142.6"></polygon><polygon points="254.3,157.8 252.8,156.3 254.5,154.6 255.6,155.4"></polygon><polygon points="276.4,139.6 277.9,137.9 279.4,138.5 279.8,140.0 277.4,140.7"></polygon><polygon points="272.7,156.9 274.4,159.1 272.1,160.6 270.3,158.2"></polygon><polygon points="264.0,171.4 263.2,172.7 261.7,172.7 262.6,171.2"></polygon></g></svg> czas zespołu?</h2><p style="margin:0;font-size:19px;line-height:1.5;color:#E3E8FF">Opowiedz mi o nim w 20 minut. Powiem wprost, co da się zautomatyzować, ile to potrwa i czy w ogóle warto.</p></div><div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start"><a href="Kontakt.dc.html" style="background:#FFFFFF;color:#111111;padding:16px 26px;border-radius:999px;font-size:18px;font-weight:700">Porozmawiajmy →</a><button type="button" onClick="{{ copyMail }}" style="background:none;border:0;padding:0;cursor:pointer;color:#FFFFFF;font-family:'JetBrains Mono',monospace;font-size:15px;text-decoration:underline">lub skopiuj adres: [twoj@email.pl]</button></div></section>
+</main>
+<footer style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:24px;border-top:2px solid #111111;font-family:'JetBrains Mono',monospace;font-size:13px;color:#555B66"><span>Ta strona: Next.js · [waga] KB · Lighthouse [wynik] · <a href="#" style="text-decoration:underline">kod na GitHubie ↗</a></span><span>© 2026 Stanisław · stfron</span></footer>
+</div>
+<sc-if value="{{ showToast }}" hint-placeholder-val="{{ false }}"><div role="status" class="rise" style="position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:60;background:#05080B;color:#8DF7B5;font-family:'JetBrains Mono',monospace;font-size:14px;padding:12px 18px;border-radius:10px;border:1px solid #2B3642">{{ toastText }}</div></sc-if>
+<sc-if value="{{ isOpen }}" hint-placeholder-val="{{ false }}">
+<div style="position:fixed;inset:0;z-index:50;background:rgba(17,17,17,0.88);display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;overflow:auto">
+<sc-if value="{{ isTyping }}" hint-placeholder-val="{{ true }}">
+<div role="dialog" aria-modal="true" aria-label="Uruchamianie demo" class="pop" style="width:100%;max-width:960px;background:#05080B;border:1px solid #2B3642;border-radius:16px;overflow:hidden;font-family:'JetBrains Mono',monospace;font-size:15px;color:#E6EDF3">
+<div style="display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid #2B3642">
+<span style="flex:1;color:#9AA7B4;font-size:13px">{{ title }} — zsh</span>
+<button type="button" onClick="{{ skip }}" style="background:transparent;border:1px solid #2B3642;color:#E6EDF3;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:13px;padding:6px 12px;border-radius:8px">Pomiń animację</button>
+<button type="button" aria-label="Zamknij" onClick="{{ close }}" style="background:transparent;border:1px solid #2B3642;color:#E6EDF3;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:16px;padding:4px 12px;border-radius:8px">×</button>
+</div>
+<div style="padding:20px 24px;min-height:200px;max-height:60vh;overflow:auto;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;line-height:1.5;white-space:pre-wrap;font-size:14px">
+<sc-for list="{{ lines }}" as="ln" hint-placeholder-count="3"><div style="color:{{ ln.color }}">{{ ln.text }}</div></sc-for>
+<div><span style="color:#8DF7B5">{{ prompt }}</span> {{ cur }}<span class="caret" style="color:#8DF7B5">▌</span></div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ isReady }}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-modal="true" aria-label="Podgląd demo" class="pop" style="width:80%;height:80%;min-width:300px;min-height:320px;display:flex;flex-direction:column;background:#FFFFFF;border-radius:16px;overflow:hidden;color:#111111;font-family:'Space Grotesk',sans-serif">
+<div style="display:flex;align-items:center;gap:12px;padding:10px 14px;background:#E8EAEE;font-family:'JetBrains Mono',monospace;font-size:13px;flex-wrap:wrap"><span style="background:#FFFFFF;padding:4px 12px;border-radius:999px;flex:1;color:#555B66">{{ url }}</span><a href="#" style="color:#2F4BFF;font-weight:600">Otwórz w nowej karcie ↗</a><button type="button" aria-label="Zamknij" onClick="{{ close }}" style="background:transparent;border:1px solid #9AA0AA;color:#111111;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:16px;padding:2px 12px;border-radius:8px">×</button></div>
+<div style="flex:1;background:{{ coverBg }};display:flex;align-items:center;justify-content:center;text-align:center;padding:24px"><span class="rise" style="font-size:32px;font-weight:700;color:{{ coverFg }}">[Tu pojawi się działające demo projektu]</span></div>
+</div>
+</sc-if>
+</div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2350}}'>
+// Logi odwzorowują prawdziwe wyjście narzędzi (Laravel 11, Next.js 15, .NET 8). Wersje i czasy podmień na swoje.
+const P = [
+{title:'~/stfron/crm',dir:'crm',url:'http://localhost:3000',bg:'#2F4BFF',fg:'#FFFFFF',s:[
+['c','cd ~/stfron/crm'],
+['c','(cd api && php artisan serve &)'],
+['o',''],['i','   INFO  Server running on [http://127.0.0.1:8000].'],['o',''],['o','  Press Ctrl+C to stop the server'],['o',''],
+['c','npm run dev'],
+['o',''],['o','> crm@0.1.0 dev'],['o','> next dev'],['o',''],['w','   ▲ Next.js 15.1.0'],['o','   - Local:        http://localhost:3000'],['o',''],['g',' ✓ Ready in 1.8s'],
+['c','open http://localhost:3000']]},
+{title:'~/stfron/panel-admina',dir:'panel-admina',url:'http://127.0.0.1:8000/admin',bg:'#FFD23F',fg:'#111111',s:[
+['c','cd ~/stfron/panel-admina'],
+['c','php artisan serve &'],
+['o','[1] 48213'],['o',''],['i','   INFO  Server running on [http://127.0.0.1:8000].'],['o',''],['o','  Press Ctrl+C to stop the server'],['o',''],
+['c','open http://127.0.0.1:8000/admin']]},
+{title:'~/stfron/automat-zapytan',dir:'automat-zapytan',url:'http://localhost:3000',bg:'#111111',fg:'#FFFFFF',s:[
+['c','cd ~/stfron/automat-zapytan'],
+['c','dotnet run --project Api &'],
+['o','[1] 51877'],['o','Building...'],['g','info: Microsoft.Hosting.Lifetime[14]'],['o','      Now listening on: http://localhost:5000'],['g','info: Microsoft.Hosting.Lifetime[0]'],['o','      Application started. Press Ctrl+C to shut down.'],
+['c','npm run dev'],
+['o',''],['o','> automat-zapytan@0.1.0 dev'],['o','> next dev'],['o',''],['w','   ▲ Next.js 15.1.0'],['o','   - Local:        http://localhost:3000'],['o',''],['g',' ✓ Ready in 2.1s'],
+['c','open http://localhost:3000']]}
+];
+// TODO(stack-auto): sekcja „Stack” ma być generowana automatycznie z listy projektów.
+// Plan (do realizacji w wersji Next.js):
+// 1. Każdy projekt w danych (P / projects.ts) dostaje pole stack: ['laravel', 'php'] (klucze, a nie nazwy).
+// 2. Jeden rejestr technologii STACK = { laravel: { label: 'Laravel', icon: <svg/komponent> }, ... } trzyma nazwę i ikonę w jednym miejscu.
+// 3. Sekcja Stack = unikalne klucze ze wszystkich projektów, posortowane malejąco według liczby projektów, które ich używają.
+// 4. Klucz bez wpisu w rejestrze: chip bez ikony (fallback) i ostrzeżenie podczas builda.
+// 5. Opcjonalnie: ręczne przypięcie (pinned) i ukrywanie (hidden); kafelki też biorą etykiety z tego samego rejestru.
+// Teraz: chipy w sekcji Stack są wpisane ręcznie, a ikony to uproszczone znaki zastępcze.
+const W = ['Zastępuję Excele aplikacjami.', 'Automatyzuję procesy.', 'Projektuję architekturę.'];
+// Pierwsze przejście drugiej frazy ma literówkę poprawianą backspace'em, jak przy prawdziwym pisaniu.
+const TYPO = { 1: 'Automatyzuję procsey' + '\b\b\b' + 'esy.' };
+const jit = (a, b) => a + Math.random() * (b - a);
+class Component extends DCLogic {
+constructor(...a) {
+super(...a);
+this.state = { open: -1, lines: [], cur: '', phase: 'idle', typed: '', a: { dark: false, fs: 0, hc: false, rm: false, ul: false, ls: false }, panel: false };
+this.t = null;
+this.h = null;
+}
+componentDidMount() {
+try { console.log('%c$ whoami%c\nStanisław · stfron\nZaglądasz do konsoli? Kod tej strony: [link do repo]', 'color:#2F4BFF;font-weight:700;font-family:monospace', 'font-family:monospace'); } catch (e) {}
+let a = { dark: false, fs: 0, hc: false, rm: false, ul: false, ls: false };
+try { a.dark = !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches); } catch (e) {}
+try { const sv = JSON.parse(window.localStorage.getItem('a11y') || 'null'); if (sv) a = Object.assign(a, sv); } catch (e) {}
+const sysRm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+this.setState({ a: a });
+this.used = {};
+if (sysRm || a.rm) { this.setState({ typed: W[0] }); return; }
+this.play(0);
+}
+play(wi) {
+const seq = (TYPO[wi] && !this.used[wi]) ? TYPO[wi] : W[wi];
+this.used[wi] = true;
+this.key(wi, seq, 0, '');
+}
+key(wi, seq, k, txt) {
+if (k >= seq.length) { this.h = setTimeout(() => this.erase(wi, txt), 1800); return; }
+const c = seq[k];
+const next = c === '\b' ? txt.slice(0, -1) : txt + c;
+this.setState({ typed: next });
+const nc = seq[k + 1];
+let d = c === '\b' ? jit(55, 80) : c === ' ' ? jit(110, 170) : jit(55, 115);
+if (nc === '\b' && c !== '\b') d = jit(380, 520);
+this.h = setTimeout(() => this.key(wi, seq, k + 1, next), d);
+}
+erase(wi, txt) {
+if (txt.length > 0) { const n = txt.slice(0, -1); this.setState({ typed: n }); this.h = setTimeout(() => this.erase(wi, n), jit(25, 45)); }
+else { this.h = setTimeout(() => this.play((wi + 1) % W.length), 420); }
+}
+componentWillUnmount() { clearTimeout(this.t); clearTimeout(this.h); clearTimeout(this.q); }
+setA(patch) {
+const a = Object.assign({}, this.state.a, patch);
+this.setState({ a: a });
+try { window.localStorage.setItem('a11y', JSON.stringify(a)); } catch (e) {}
+if ('rm' in patch) {
+clearTimeout(this.h);
+if (a.rm) { this.setState({ typed: W[0] }); } else { this.play(0); }
+}
+}
+copy() {
+const mail = '[twoj@email.pl]';
+const done = (ok) => { clearTimeout(this.q); this.setState({ toast: ok ? '✓ skopiowano do schowka' : 'skopiuj ręcznie: ' + mail }); this.q = setTimeout(() => this.setState({ toast: '' }), 2200); };
+try { navigator.clipboard.writeText(mail).then(() => done(true), () => done(false)); } catch (e) { done(false); }
+}
+mk(l, dir) {
+if (l[0] === 'c') return { text: (dir ? dir : '~') + ' $ ' + l[1], color: '#E6EDF3' };
+const col = { o: '#9AA7B4', i: '#7FB2FF', g: '#8DF7B5', w: '#FFFFFF' };
+return { text: l[1] === '' ? ' ' : l[1], color: col[l[0]] || '#9AA7B4' };
+}
+begin(i) {
+clearTimeout(this.t);
+const rm = (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) || this.state.a.rm;
+this.cwd = ''; this.setState({ open: i, lines: [], cur: '', phase: 'typing', prompt: '~ $' });
+if (rm) { this.finish(i); } else { this.t = setTimeout(() => this.run(i, 0, 0), 250); }
+}
+finish(i) {
+clearTimeout(this.t);
+let dir = ''; this.setState({ lines: P[i].s.map((l) => { const m = this.mk(l, dir); if (l[0] === 'c' && l[1].indexOf('cd ') === 0) dir = P[i].dir; return m; }), cur: '', phase: 'ready' });
+}
+run(i, idx, ch) {
+const p = P[i], st = p.s;
+if (idx >= st.length) { this.t = setTimeout(() => this.setState({ phase: 'ready', cur: '' }), 380); return; }
+const l = st[idx];
+const dir = this.cwd || '';
+if (l[0] !== 'c') {
+this.t = setTimeout(() => { this.setState({ lines: [...this.state.lines, this.mk(l, dir)] }); this.run(i, idx + 1, 0); }, l[1] === '' ? 30 : jit(40, 110));
+return;
+}
+if (ch === 0) this.setState({ prompt: (dir ? dir : '~') + ' $' });
+if (ch < l[1].length) {
+this.setState({ cur: l[1].slice(0, ch + 1) });
+const c = l[1][ch];
+this.t = setTimeout(() => this.run(i, idx, ch + 1), c === ' ' ? jit(45, 80) : jit(16, 42));
+} else {
+this.t = setTimeout(() => {
+this.setState({ lines: [...this.state.lines, this.mk(l, dir)], cur: '' });
+if (l[1].indexOf('cd ') === 0) this.cwd = p.dir;
+this.run(i, idx + 1, 0);
+}, jit(200, 320));
+}
+}
+renderVals() {
+const s = this.state;
+const tv = { copyMail: () => this.copy(), showToast: !!s.toast, toastText: s.toast || '' };
+const A = s.a;
+const on = (k, v) => { tv[k] = v ? 'true' : 'false'; tv[k + 'Bg'] = v ? '#111111' : 'transparent'; tv[k + 'Fg'] = v ? '#FFFFFF' : '#111111'; };
+on('isLight', !A.dark); on('isDark', A.dark); on('isFs0', A.fs === 0); on('isFs1', A.fs === 1); on('isFs2', A.fs === 2);
+on('isHc', A.hc); on('isRm', A.rm); on('isUl', A.ul); on('isLs', A.ls);
+tv.rootClass = [A.dark ? 'dark' : '', A.hc ? 'hc' : '', A.rm ? 'rm' : '', A.ul ? 'ul' : '', A.ls ? 'ls' : '', A.fs ? 'fs' + A.fs : ''].join(' ').trim();
+tv.panelOpen = s.panel ? 'true' : 'false';
+tv.panelShow = !!s.panel;
+const ex = s.ex || {};
+[4, 5, 6].forEach((n) => { tv['ex' + n] = !!ex[n]; tv['ex' + n + 'A'] = ex[n] ? 'true' : 'false'; tv['ex' + n + 'L'] = ex[n] ? 'zwiń ↑' : 'rozwiń ↓'; tv['tg' + n] = () => this.setState({ ex: Object.assign({}, this.state.ex || {}, { [n]: !(this.state.ex || {})[n] }) }); });
+tv.togglePanel = () => this.setState({ panel: !this.state.panel });
+tv.setLight = () => this.setA({ dark: false }); tv.setDark = () => this.setA({ dark: true });
+tv.fs0 = () => this.setA({ fs: 0 }); tv.fs1 = () => this.setA({ fs: 1 }); tv.fs2 = () => this.setA({ fs: 2 });
+tv.tHc = () => this.setA({ hc: !A.hc }); tv.tRm = () => this.setA({ rm: !A.rm }); tv.tUl = () => this.setA({ ul: !A.ul }); tv.tLs = () => this.setA({ ls: !A.ls });
+tv.resetA11y = () => this.setA({ dark: false, fs: 0, hc: false, rm: false, ul: false, ls: false });
+const p = P[s.open] || P[0];
+return {
+open0: () => this.begin(0),
+open1: () => this.begin(1),
+open2: () => this.begin(2),
+...tv,
+typed: s.typed,
+isOpen: s.open >= 0,
+isTyping: s.open >= 0 && s.phase === 'typing',
+isReady: s.open >= 0 && s.phase === 'ready',
+lines: s.lines,
+cur: s.cur,
+prompt: s.prompt || '~ $',
+title: p.title,
+url: p.url,
+coverBg: p.bg,
+coverFg: p.fg,
+skip: () => this.finish(s.open),
+close: () => { clearTimeout(this.t); this.setState({ open: -1, lines: [], cur: '', phase: 'idle' }); }
+};
+}
+}
+</script>
+</body>
+</html>

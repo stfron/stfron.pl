@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Agent AI, który sam dodaje produkty do koszyka – Blog</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#111111;text-decoration:none}a:hover{color:#2F4BFF}
+:focus-visible{outline:3px solid #2F4BFF;outline-offset:4px;border-radius:8px}
+@media(max-width:640px){.wrap{padding:20px 20px 48px!important;gap:40px!important}.navr{width:100%;gap:18px!important}.lbl{display:none}#rozmowa,.cta2{padding:32px 22px!important;border-radius:22px!important}#dostepnosc{right:20px!important;top:120px!important;max-width:calc(100% - 40px)!important}}
+.skip{position:absolute;left:16px;top:-80px;z-index:80;background:#111111;color:#FFFFFF!important;padding:12px 18px;border-radius:10px}.skip:focus{top:16px}
+.fs1{zoom:1.15}.fs2{zoom:1.3}
+.ul a{text-decoration:underline!important;text-underline-offset:4px}
+.ls p,.ls [style*="line-height:1.45"],.ls [style*="line-height: 1.45"],.ls [style*="line-height:1.5"],.ls [style*="line-height: 1.5"]{line-height:1.85!important;letter-spacing:.03em!important;word-spacing:.08em!important}
+.rm *,.rm *::before,.rm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.hc [style*="color:#555B66"],.hc [style*="color: rgb(85, 91, 102)"]{color:#111111!important}.hc [style*="color:#E3E8FF"],.hc [style*="color: rgb(227, 232, 255)"]{color:#FFFFFF!important}
+.dark{background:#0E1116!important;color:#E6EDF3!important}.dark a{color:#E6EDF3}.dark a:hover{color:#8FA2FF}
+.dark [style*="background:#FFFFFF"],.dark [style*="background: rgb(255, 255, 255)"]{background:#161B22!important}.dark [style*="background:#E8EAEE"],.dark [style*="background: rgb(232, 234, 238)"]{background:#21262D!important}
+.dark [style*="color:#111111"],.dark [style*="color: rgb(17, 17, 17)"]{color:#E6EDF3!important}.dark [style*="color:#555B66"],.dark [style*="color: rgb(85, 91, 102)"]{color:#A7B0BC!important}
+.dark [style*="background:#111111"],.dark [style*="background: rgb(17, 17, 17)"]{background:#E6EDF3!important;color:#0E1116!important}
+.dark [style*="solid #111111"],.dark [style*="solid rgb(17, 17, 17)"]{border-color:#5A6472!important}.dark [style*="solid #555B66"],.dark [style*="solid rgb(85, 91, 102)"]{border-color:#5A6472!important}
+.dark.hc{background:#000000!important;color:#FFFFFF!important}.dark.hc [style*="color:#555B66"],.dark.hc [style*="color: rgb(85, 91, 102)"],.dark.hc [style*="color:#111111"],.dark.hc [style*="color: rgb(17, 17, 17)"]{color:#FFFFFF!important}.dark.hc [style*="solid #111111"],.dark.hc [style*="solid rgb(17, 17, 17)"]{border-color:#FFFFFF!important}.dark.hc [style*="background:#FFFFFF"],.dark.hc [style*="background: rgb(255, 255, 255)"]{background:#000000!important}
+.dark :focus-visible{outline-color:#8FA2FF}a:hover{color:#2F4BFF}
+.dark .row:hover{background:#161B22}.cta2 :focus-visible{outline-color:#FFFFFF}
+</style>
+</helmet>
+<div class="{{ rootClass }}" style="min-height:1700px;background:#F3F4F6;color:#111111;font-family:'Space Grotesk',sans-serif">
+<a href="#tresc" class="skip">Przejdź do treści</a>
+<div class="wrap" style="position:relative;max-width:1200px;margin:0 auto;padding:32px 40px 64px;box-sizing:border-box;display:flex;flex-direction:column;gap:48px">
+<nav style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;font-size:18px;font-weight:700">
+<a href="Alt.dc.html">Stanisław</a>
+<span class="navr" style="display:flex;gap:24px;flex-wrap:wrap;align-items:center;font-weight:500;font-size:16px"><button type="button" onClick="{{ togglePanel }}" aria-expanded="{{ panelOpen }}" aria-controls="dostepnosc" aria-label="Dostępność" style="display:inline-flex;align-items:center;gap:8px;background:none;border:2px solid currentColor;color:inherit;border-radius:999px;padding:7px 14px;font:inherit;cursor:pointer;line-height:1"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="1.8"></circle><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5M12 14.5l-3 6M12 14.5l3 6"></path></svg><span class="lbl">Dostępność</span></button><a href="Blog.dc.html" style="font-weight:700;text-decoration:underline;text-underline-offset:6px">Blog</a><a href="Kontakt.dc.html" style="background:#111111;color:#FFFFFF;padding:10px 18px;border-radius:999px;line-height:1">Porozmawiajmy →</a></span>
+</nav>
+<sc-if value="{{ panelShow }}" hint-placeholder-val="{{ false }}"><div id="dostepnosc" role="region" aria-label="Ustawienia dostępności" class="rise" style="position:absolute;right:40px;top:88px;z-index:40;width:340px;max-width:calc(100% - 80px);box-sizing:border-box;background:#FFFFFF;border:2px solid #111111;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:16px;font-size:15px;font-weight:500"><div style="display:flex;justify-content:space-between;align-items:center"><span style="font-weight:700;font-size:18px">Dostępność</span><button type="button" aria-label="Zamknij ustawienia dostępności" onClick="{{ togglePanel }}" style="background:none;border:0;color:inherit;font-size:22px;cursor:pointer;padding:4px 8px">×</button></div><div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#555B66">motyw</span><div style="display:flex;gap:8px"><button type="button" onClick="{{ setLight }}" aria-pressed="{{ isLight }}" style="background:{{ isLightBg }};color:{{ isLightFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;flex:1">Jasny</button><button type="button" onClick="{{ setDark }}" aria-pressed="{{ isDark }}" style="background:{{ isDarkBg }};color:{{ isDarkFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;flex:1">Ciemny</button></div></div><div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#555B66">rozmiar tekstu</span><div style="display:flex;gap:8px"><button type="button" onClick="{{ fs0 }}" aria-pressed="{{ isFs0 }}" style="background:{{ isFs0Bg }};color:{{ isFs0Fg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;flex:1;font-size:14px">A</button><button type="button" onClick="{{ fs1 }}" aria-pressed="{{ isFs1 }}" style="background:{{ isFs1Bg }};color:{{ isFs1Fg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;flex:1;font-size:17px">A+</button><button type="button" onClick="{{ fs2 }}" aria-pressed="{{ isFs2 }}" style="background:{{ isFs2Bg }};color:{{ isFs2Fg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;flex:1;font-size:20px">A++</button></div></div><div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#555B66">czytelność</span><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px"><button type="button" onClick="{{ tHc }}" aria-pressed="{{ isHc }}" style="background:{{ isHcBg }};color:{{ isHcFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;">Wysoki kontrast</button><button type="button" onClick="{{ tRm }}" aria-pressed="{{ isRm }}" style="background:{{ isRmBg }};color:{{ isRmFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;">Bez animacji</button><button type="button" onClick="{{ tUl }}" aria-pressed="{{ isUl }}" style="background:{{ isUlBg }};color:{{ isUlFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;">Podkreśl linki</button><button type="button" onClick="{{ tLs }}" aria-pressed="{{ isLs }}" style="background:{{ isLsBg }};color:{{ isLsFg }};border:2px solid #111111;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;">Większe odstępy</button></div></div><button type="button" onClick="{{ resetA11y }}" style="align-self:flex-start;background:none;border:0;padding:0;color:#555B66;font-family:'JetBrains Mono',monospace;font-size:13px;text-decoration:underline;cursor:pointer">przywróć domyślne</button></div></sc-if>
+<main id="tresc" tabindex="-1" style="display:flex;flex-direction:column;gap:48px;outline:none">
+<article style="max-width:760px;display:flex;flex-direction:column;gap:22px">
+<a href="Blog.dc.html" style="font-family:'JetBrains Mono',monospace;font-size:14px;color:#555B66">← wszystkie wpisy</a>
+<span style="font-family:'JetBrains Mono',monospace;font-size:14px;color:#555B66">~/stfron/blog/agent-ai-koszyk</span>
+<h1 style="margin:0;font-size:clamp(36px,5vw,60px);line-height:1.1;font-weight:700;letter-spacing:-0.02em">Agent AI, który sam dodaje produkty do koszyka</h1>
+<span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#555B66">[data] · [czas czytania] · AI · e-commerce</span>
+<p style="margin:0;font-size:22px;line-height:1.6;font-weight:500">AI przydaje się nie tylko do pisania kodu. Opisuję, jak wdrożyłem integrację z agentem, który automatycznie dodaje produkty do koszyka, i co było w tym najtrudniejsze.</p>
+<h2 style="margin:0;font-size:28px;font-weight:700;line-height:1.25">Problem</h2><p style="margin:0;font-size:19px;line-height:1.7;color:#555B66">[Kto i po co dodawał produkty ręcznie, ile czasu to zajmowało.]</p><h2 style="margin:0;font-size:28px;font-weight:700;line-height:1.25">Jak to działa</h2><p style="margin:0;font-size:19px;line-height:1.7;color:#555B66">[Przepływ: polecenie użytkownika → rozpoznanie produktów → API sklepu → koszyk → potwierdzenie.]</p><h2 style="margin:0;font-size:28px;font-weight:700;line-height:1.25">Najtrudniejsze momenty</h2><p style="margin:0;font-size:19px;line-height:1.7;color:#555B66">[Pomyłki agenta, produkty niejednoznaczne, koszty i czas odpowiedzi.]</p><h2 style="margin:0;font-size:28px;font-weight:700;line-height:1.25">Efekt</h2><p style="margin:0;font-size:19px;line-height:1.7;color:#555B66">[Co się zmieniło dla użytkownika, tylko dane, które masz.]</p><h2 style="margin:0;font-size:28px;font-weight:700;line-height:1.25">Czego się nauczyłem</h2><p style="margin:0;font-size:19px;line-height:1.7;color:#555B66">[1–2 zdania.]</p>
+</article>
+<section class="cta2" style="background:#2F4BFF;color:#FFFFFF;border-radius:28px;padding:40px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;max-width:760px;box-sizing:border-box">
+<h2 style="margin:0;flex:1 1 320px;font-size:30px;line-height:1.2;font-weight:700">Zastanawiasz się, czy AI przyda się w Twojej firmie?</h2>
+<a href="Kontakt.dc.html" style="background:#FFFFFF;color:#111111;padding:16px 26px;border-radius:999px;font-size:18px;font-weight:700">Porozmawiajmy →</a>
+</section>
+</main>
+<footer style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:24px;border-top:2px solid #111111;font-family:'JetBrains Mono',monospace;font-size:13px;color:#555B66"><a href="Blog.dc.html" style="color:#555B66">← blog</a><span>© 2026 Stanisław · stfron</span></footer>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1700}}'>
+class Component extends DCLogic {
+constructor(...a) {
+super(...a);
+this.state = { a: { dark: false, fs: 0, hc: false, rm: false, ul: false, ls: false }, panel: false };
+}
+componentDidMount() { this.initA11y(); }
+initA11y() {
+let a = { dark: false, fs: 0, hc: false, rm: false, ul: false, ls: false };
+try { a.dark = !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches); } catch (e) {}
+try { const sv = JSON.parse(window.localStorage.getItem('a11y') || 'null'); if (sv) a = Object.assign(a, sv); } catch (e) {}
+this.setState({ a: a });
+}
+setA(patch) {
+const a = Object.assign({}, this.state.a, patch);
+this.setState({ a: a });
+try { window.localStorage.setItem('a11y', JSON.stringify(a)); } catch (e) {}
+}
+a11yVals() {
+const s = this.state, A = s.a, tv = {};
+const on = (k, v) => { tv[k] = v ? 'true' : 'false'; tv[k + 'Bg'] = v ? '#111111' : 'transparent'; tv[k + 'Fg'] = v ? '#FFFFFF' : '#111111'; };
+on('isLight', !A.dark); on('isDark', A.dark); on('isFs0', A.fs === 0); on('isFs1', A.fs === 1); on('isFs2', A.fs === 2);
+on('isHc', A.hc); on('isRm', A.rm); on('isUl', A.ul); on('isLs', A.ls);
+tv.rootClass = [A.dark ? 'dark' : '', A.hc ? 'hc' : '', A.rm ? 'rm' : '', A.ul ? 'ul' : '', A.ls ? 'ls' : '', A.fs ? 'fs' + A.fs : ''].join(' ').trim();
+tv.panelOpen = s.panel ? 'true' : 'false';
+tv.panelShow = !!s.panel;
+tv.togglePanel = () => this.setState({ panel: !this.state.panel });
+tv.setLight = () => this.setA({ dark: false }); tv.setDark = () => this.setA({ dark: true });
+tv.fs0 = () => this.setA({ fs: 0 }); tv.fs1 = () => this.setA({ fs: 1 }); tv.fs2 = () => this.setA({ fs: 2 });
+tv.tHc = () => this.setA({ hc: !A.hc }); tv.tRm = () => this.setA({ rm: !A.rm }); tv.tUl = () => this.setA({ ul: !A.ul }); tv.tLs = () => this.setA({ ls: !A.ls });
+tv.resetA11y = () => this.setA({ dark: false, fs: 0, hc: false, rm: false, ul: false, ls: false });
+return tv;
+}
+renderVals() {
+return this.a11yVals();
+}
+}
+</script>
+</body>
+</html>
