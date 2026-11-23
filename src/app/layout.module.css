@@ -1,0 +1,21 @@
+.wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+  max-width: var(--container);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: var(--container-pad);
+}
+
+.main {
+  flex: 1;
+  outline: none;
+}
+
+@media (max-width: 640px) {
+  .wrap {
+    gap: 2.5rem;
+  }
+}
