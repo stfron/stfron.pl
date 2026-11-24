@@ -1,0 +1,14 @@
+.git
+.github
+.next
+node_modules
+coverage
+playwright-report
+test-results
+e2e
+design-reference
+Dockerfile
+docker-compose*.yml
+.env*
+!.env.example
+*.md

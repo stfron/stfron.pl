@@ -1,0 +1,18 @@
+# Local:      docker compose up --build
+# Production: docker compose pull && docker compose up -d   (image built by CI, see README)
+services:
+  web:
+    image: ghcr.io/stanislawfron/stfron.pl:${IMAGE_TAG:-latest}
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-https://stfron.pl}
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      NODE_ENV: production
+    # Bound to localhost only: on the server nginx (managed by Ploi) proxies to it.
+    ports:
+      - '127.0.0.1:${APP_PORT:-3000}:3000'
+    restart: unless-stopped
