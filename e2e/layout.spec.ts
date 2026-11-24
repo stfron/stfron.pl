@@ -1,0 +1,30 @@
+import { expect, test } from '@playwright/test';
+import { expectNoA11yViolations } from './axe';
+
+test('home page renders the shared layout', async ({ page }) => {
+  await page.goto('/');
+  await expect(page).toHaveTitle(/Stanisław \(stfron\)/);
+  await expect(page.getByRole('link', { name: 'Stanisław' }).first()).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Porozmawiajmy →' }).first()).toHaveAttribute(
+    'href',
+    '/kontakt',
+  );
+  await expect(page.locator('main#tresc')).toBeVisible();
+  await expectNoA11yViolations(page);
+});
+
+test('skip link moves focus to the main content', async ({ page, browserName }) => {
+  test.skip(browserName !== 'chromium', 'keyboard flow checked once');
+  await page.goto('/');
+  await page.keyboard.press('Tab');
+  const skip = page.getByRole('link', { name: 'Przejdź do treści' });
+  await expect(skip).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('main#tresc')).toBeFocused();
+});
+
+test('health endpoint answers', async ({ request }) => {
+  const res = await request.get('/api/health');
+  expect(res.ok()).toBe(true);
+  expect(await res.json()).toEqual({ status: 'ok' });
+});

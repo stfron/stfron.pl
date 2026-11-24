@@ -20,7 +20,7 @@ export default defineConfig({
   webServer: process.env.E2E_BASE_URL
     ? undefined
     : {
-        command: `pnpm start --port ${PORT}`,
+        command: `PORT=${PORT} HOSTNAME=127.0.0.1 pnpm start`,
         url: baseURL,
         reuseExistingServer: !process.env.CI,
         timeout: 120_000,
