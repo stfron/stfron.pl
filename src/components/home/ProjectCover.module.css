@@ -1,0 +1,101 @@
+.cover {
+  position: relative;
+  height: 190px;
+  overflow: hidden;
+}
+
+/* 01: sketch of an app window */
+.window {
+  position: absolute;
+  inset: 32px -24px -30px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 14px 0 0;
+  background: #ffffff;
+}
+
+.windowTitle {
+  width: 35%;
+  height: 10px;
+  border-radius: 5px;
+  background: #111111;
+}
+
+.windowLine {
+  height: 8px;
+  border-radius: 4px;
+  background: #d5d8de;
+}
+
+.windowBlock {
+  width: 80%;
+  height: 46px;
+  border-radius: 8px;
+  background: #2f4bff;
+  opacity: 0.15;
+}
+
+/* 02: bar chart + black circle */
+.circle {
+  position: absolute;
+  right: -30px;
+  top: -40px;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: #111111;
+}
+
+.chart {
+  position: absolute;
+  left: 28px;
+  top: 34px;
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  width: 58%;
+  height: 110px;
+  padding: 14px;
+  border: 2px solid #111111;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.bar {
+  flex: 1;
+  border-radius: 4px;
+  background: #111111;
+}
+
+.barAccent {
+  background: #2f4bff;
+}
+
+/* 03: grid of squares */
+.grid {
+  position: absolute;
+  right: 24px;
+  top: 28px;
+  display: grid;
+  grid-template-columns: repeat(4, 40px);
+  gap: 10px;
+}
+
+.grid > span {
+  height: 40px;
+  border-radius: 10px;
+}
+
+.accent {
+  background: #2f4bff;
+}
+
+.white {
+  background: #ffffff;
+}
+
+.dim {
+  background: #2b3642;
+}

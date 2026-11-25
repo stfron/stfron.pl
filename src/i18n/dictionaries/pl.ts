@@ -6,6 +6,7 @@ export const pl = {
   common: {
     skipToContent: 'Przejdź do treści',
     talk: 'Porozmawiajmy →',
+    swipeHint: 'przesuń w bok →',
   },
   nav: {
     label: 'Nawigacja główna',
@@ -15,6 +16,86 @@ export const pl = {
   footer: {
     builtWith: 'Ta strona: Next.js',
     sourceCode: 'kod na GitHubie ↗',
+  },
+  hero: {
+    phrases: ['Zastępuję Excele aplikacjami.', 'Automatyzuję procesy.', 'Projektuję architekturę.'],
+    secondLine: { before: 'Każdy mój projekt możesz ', highlight: 'zobaczyć', after: ' tutaj.' },
+    bio: 'Od ponad 3 lat tworzę oprogramowanie dla firm z branży osłon okiennych. Projekty prowadzę samodzielnie: od pierwszej rozmowy po wdrożenie i utrzymanie.',
+    seeProjects: 'Zobacz projekty',
+  },
+  projects: {
+    heading: 'Projekty demonstracyjne',
+    sliderLabel: 'Projekty demonstracyjne, przewijane w poziomie',
+    runDemo: '>_ uruchom demo',
+  },
+  about: {
+    heading: 'O mnie',
+    sliderLabel: 'O mnie, przewijane w poziomie',
+    photoPlaceholder: '[Twoje zdjęcie]',
+    photoLabel: 'Miejsce na zdjęcie',
+    expand: 'rozwiń ↓',
+    collapse: 'zwiń ↑',
+    tiles: [
+      {
+        title: 'Brownfield i greenfield',
+        text: 'Zaczynałem od rozwijania istniejących projektów w e-commerce i branży osłon okiennych. Z czasem przebudowałem je w nowe systemy, które się skalują i są proste w utrzymaniu.',
+        link: { label: 'Jak wyprowadziłem projekt legacy na prostą →', href: '/blog/legacy' },
+      },
+      {
+        title: 'Aktualne technologie',
+        text: 'Zaktualizowałem projekt z PHP 5.6 do 8.2. Pilnuję, żeby projekty, które prowadzę, nie zostawały na wersjach bez wsparcia.',
+        link: {
+          label: 'Z PHP 5.6 do 8.2: jak przeprowadziłem migrację →',
+          href: '/blog/php-5-6-do-8-2',
+        },
+      },
+      {
+        title: 'AI w codziennej pracy',
+        text: 'Wdrożyłem agenta AI, który sam dodaje produkty do koszyka. Na co dzień AI jest stałą częścią mojej pracy.',
+        link: {
+          label: 'Agent AI, który sam dodaje produkty do koszyka →',
+          href: '/blog/agent-ai-koszyk',
+        },
+      },
+      {
+        title: 'Kontakt z klientem',
+        text: 'Biorę udział w spotkaniach jako specjalista techniczny.',
+        more: 'Klient wie, co się dzieje na każdym etapie: od zgłoszenia problemu, przez planowanie, implementację i wdrożenie, po prezentację gotowego rozwiązania.',
+      },
+      {
+        title: 'Praca w zespole',
+        text: 'Analizuję wymagania klientów i ustalam sposób realizacji z PM-em.',
+        more: 'Oprócz własnych zadań przydzielam zadania innym osobom w zespole i nadzoruję ich wykonanie.',
+      },
+      {
+        title: 'Wdrożenia i utrzymanie',
+        text: 'Po wdrożeniu dalej odpowiadam za serwery, aktualizacje i poprawki.',
+        moreList: [
+          'aktualizuję środowiska deweloperskie i produkcyjne,',
+          'zarządzam serwerami przez narzędzia takie jak Ploi,',
+          'wdrażam zmiany przez CI/CD, w skonteneryzowanych środowiskach,',
+          'monitoruję działanie serwerów i reaguję, gdy pojawia się problem,',
+          'po wdrożeniu zostaję przy projekcie: poprawki, aktualizacje i dalszy rozwój.',
+        ],
+      },
+    ],
+  },
+  stack: {
+    heading: 'Stack',
+  },
+  contactLinks: {
+    heading: 'Kontakt',
+    github: 'GitHub',
+    linkedin: 'LinkedIn',
+    cv: 'CV (PDF)',
+    copyEmail: 'Skopiuj adres e-mail',
+  },
+  cta: {
+    headingBefore: 'Masz proces, który ',
+    headingBite: 'zjada',
+    headingAfter: ' czas zespołu?',
+    text: 'Opowiedz mi o nim w 20 minut. Powiem wprost, co da się zautomatyzować, ile to potrwa i czy w ogóle warto.',
+    copyPrefix: 'lub skopiuj adres: ',
   },
 };
 

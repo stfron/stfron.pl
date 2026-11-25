@@ -1,0 +1,62 @@
+/* Shared look of home page sections: mono heading + optional swipe hint. */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.heading {
+  font-family: var(--font-mono);
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: normal;
+}
+
+.hint {
+  display: none;
+  margin-top: -0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+/*
+ * Desktop: grid. Mobile: horizontal slider with scroll-snap, ~84% wide cards,
+ * a peek of the next one and no visible scrollbar.
+ */
+.slider {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (max-width: 640px) {
+  .hint {
+    display: block;
+  }
+
+  .slider {
+    display: flex;
+    gap: 0.875rem;
+    margin: 0 -20px;
+    padding: 4px 20px 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding: 0 20px;
+    scrollbar-width: none;
+  }
+
+  .slider::-webkit-scrollbar {
+    display: none;
+  }
+
+  .slider > * {
+    flex: 0 0 84%;
+    scroll-snap-align: start;
+  }
+}
+
+.card {
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-card);
+}

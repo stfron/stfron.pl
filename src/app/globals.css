@@ -14,6 +14,8 @@
   --accent: #2f4bff;
   --on-accent: #ffffff;
   --accent-soft-text: #e3e8ff;
+  /* Accent used as text colour (links); lighter in the dark theme for contrast. */
+  --accent-text: var(--accent);
   --yellow: #ffd23f;
   --error: #b42318;
   --focus: var(--accent);
@@ -96,7 +98,7 @@ a {
 }
 
 a:hover {
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 button {

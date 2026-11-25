@@ -1,0 +1,72 @@
+/* Pill buttons shared across pages (no `composes`: every variant is standalone). */
+.pill,
+.dark,
+.outline,
+.white,
+.terminal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 1rem 1.625rem;
+  border: 0;
+  border-radius: 999px;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.dark {
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+}
+
+.dark:hover,
+.terminal:hover {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.outline {
+  padding: 0.875rem 1.5rem;
+  border: 2px solid var(--border);
+  background: transparent;
+  color: var(--text);
+}
+
+.white {
+  background: #ffffff;
+  color: #111111;
+}
+
+.white:hover {
+  background: var(--accent-soft-text);
+  color: #111111;
+}
+
+/* Small mono "terminal" button, e.g. ">_ uruchom demo". */
+.terminal {
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  padding: 0.625rem 1.125rem;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+/* Text-like mono button, e.g. "rozwiń ↓". */
+.textMono {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent-text);
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
