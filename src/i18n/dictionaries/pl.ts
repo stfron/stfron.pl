@@ -30,6 +30,14 @@ export const pl = {
     sliderLabel: 'Projekty demonstracyjne, przewijane w poziomie',
     runDemo: '>_ uruchom demo',
   },
+  demo: {
+    terminalLabel: 'Uruchamianie demo',
+    browserLabel: 'Podgląd demo',
+    skip: 'Pomiń animację',
+    close: 'Zamknij',
+    openInNewTab: 'Otwórz w nowej karcie ↗',
+    placeholder: '[Tu pojawi się działające demo projektu]',
+  },
   about: {
     heading: 'O mnie',
     sliderLabel: 'O mnie, przewijane w poziomie',

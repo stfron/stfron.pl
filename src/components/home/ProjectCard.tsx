@@ -2,6 +2,7 @@ import type { Project } from '@content/projects';
 import { getDictionary } from '@/i18n';
 import { techRegistry } from '@/lib/tech';
 import { typo } from '@/lib/typography';
+import { DemoButton } from '../demo/DemoButton';
 import buttons from '../ui/buttons.module.css';
 import { ProjectCover } from './ProjectCover';
 import section from './section.module.css';
@@ -22,9 +23,9 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
         <h3 className={styles.title}>{typo(project.title)}</h3>
         <p className={styles.description}>{typo(project.description)}</p>
         <div className={styles.action}>
-          <button type="button" className={buttons.terminal}>
+          <DemoButton slug={project.slug} className={buttons.terminal}>
             {t.runDemo}
-          </button>
+          </DemoButton>
         </div>
       </div>
     </article>
