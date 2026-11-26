@@ -58,3 +58,7 @@
     overflow: hidden;
   }
 }
+
+.caret[data-static] {
+  animation: none;
+}

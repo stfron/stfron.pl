@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { getDictionary } from '@/i18n';
 import buttons from '../ui/buttons.module.css';
+import { TypedLine } from './TypedLine';
 import styles from './Hero.module.css';
 
 export function Hero() {
@@ -11,10 +12,12 @@ export function Hero() {
     <header className={styles.hero}>
       <h1 className={styles.heading}>
         <span className="visually-hidden">{t.phrases.join(' ')}</span>
-        <span className={styles.typed} aria-hidden="true">
-          {t.phrases[0]}
-          <span className={styles.caret} />
-        </span>
+        <TypedLine
+          phrases={t.phrases}
+          mistake={t.mistake}
+          className={styles.typed}
+          caretClassName={styles.caret}
+        />
         {t.secondLine.before}
         <span className={styles.highlight}>{t.secondLine.highlight}</span>
         {t.secondLine.after}

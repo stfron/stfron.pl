@@ -19,6 +19,8 @@ export const pl = {
   },
   hero: {
     phrases: ['Zastępuję Excele aplikacjami.', 'Automatyzuję procesy.', 'Projektuję architekturę.'],
+    /** Typo made only on the first pass of phrase 2. */
+    mistake: { phraseIndex: 1, typed: 'Automatyzuję procsey', erase: 3 },
     secondLine: { before: 'Każdy mój projekt możesz ', highlight: 'zobaczyć', after: ' tutaj.' },
     bio: 'Od ponad 3 lat tworzę oprogramowanie dla firm z branży osłon okiennych. Projekty prowadzę samodzielnie: od pierwszej rozmowy po wdrożenie i utrzymanie.',
     seeProjects: 'Zobacz projekty',
