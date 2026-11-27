@@ -5,6 +5,8 @@
 export const pl = {
   common: {
     skipToContent: 'Przejdź do treści',
+    copied: '✓ skopiowano do schowka',
+    copyManually: 'Schowek jest zablokowany. Skopiuj ręcznie:',
     talk: 'Porozmawiajmy →',
     swipeHint: 'przesuń w bok →',
   },
@@ -12,6 +14,11 @@ export const pl = {
     label: 'Nawigacja główna',
     home: 'Stanisław',
     blog: 'Blog',
+  },
+  console: {
+    command: '$ whoami',
+    who: 'Stanisław · stfron',
+    peek: 'Zaglądasz do konsoli? Kod tej strony:',
   },
   footer: {
     builtWith: 'Ta strona: Next.js',

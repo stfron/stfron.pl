@@ -77,3 +77,28 @@ test.describe('home page', () => {
     await expect(page.getByRole('img', { name: 'Filament' })).toBeVisible();
   });
 });
+
+test.describe('copy e-mail', () => {
+  test('copies the address and shows a toast', async ({ page, context, browserName }) => {
+    test.skip(browserName !== 'chromium', 'clipboard permissions are Chromium-only');
+    await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+    await page.goto('/');
+    await page.getByRole('button', { name: /Skopiuj adres e-mail/ }).click();
+    await expect(page.getByRole('status')).toHaveText('✓ skopiowano do schowka');
+    expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(
+      'stanislaw.szymon.fron@gmail.com',
+    );
+    await expect(page.getByRole('status')).toBeEmpty({ timeout: 4000 });
+  });
+
+  test('shows the address when the clipboard is blocked', async ({ page }) => {
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, 'clipboard', {
+        value: { writeText: () => Promise.reject(new Error('blocked')) },
+      });
+    });
+    await page.goto('/');
+    await page.getByRole('button', { name: /lub skopiuj adres/ }).click();
+    await expect(page.getByRole('status')).toContainText('stanislaw.szymon.fron@gmail.com');
+  });
+});

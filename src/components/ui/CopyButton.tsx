@@ -1,8 +1,11 @@
 'use client';
 
+import { getDictionary } from '@/i18n';
+import { useToast } from './Toast';
+
 /**
- * Copies `value` to the clipboard. Feedback (toast) is added by the caller via
- * `onCopied` / `onFailed`.
+ * Copies `value` to the clipboard and confirms with a toast. When the
+ * clipboard is blocked the toast shows the value for manual copying.
  */
 export function CopyButton({
   value,
@@ -14,11 +17,16 @@ export function CopyButton({
   className?: string;
   children: React.ReactNode;
 } & Omit<React.ButtonHTMLAttributes<HTMLButtonElement>, 'onClick' | 'value'>) {
+  const toast = useToast();
+  const t = getDictionary().common;
+
   async function copy() {
     try {
+      if (!navigator.clipboard) throw new Error('Clipboard API unavailable');
       await navigator.clipboard.writeText(value);
+      toast(t.copied);
     } catch {
-      // Clipboard blocked: handled by the toast in a later step.
+      toast(t.copyManually, { manual: value });
     }
   }
 
