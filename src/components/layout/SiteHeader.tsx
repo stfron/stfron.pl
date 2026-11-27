@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { AccessibilityMenu } from '@/components/a11y/AccessibilityMenu';
 import { getDictionary } from '@/i18n';
 import styles from './SiteHeader.module.css';
 
@@ -11,6 +12,7 @@ export function SiteHeader() {
         {t.nav.home}
       </Link>
       <div className={styles.actions}>
+        <AccessibilityMenu />
         <Link href="/blog">{t.nav.blog}</Link>
         <Link href="/kontakt" className={styles.pill}>
           {t.common.talk}

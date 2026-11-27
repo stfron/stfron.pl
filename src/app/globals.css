@@ -52,6 +52,78 @@
   }
 }
 
+/* ---------- Themes and accessibility settings ----------
+ * Set on <html> by the "Dostępność" panel (and the inline <head> script).
+ */
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #0e1116;
+  --surface: #161b22;
+  --surface-sunken: #21262d;
+  --text: #e6edf3;
+  --muted: #a7b0bc;
+  --border: #5a6472;
+  --btn-bg: #e6edf3;
+  --btn-fg: #0e1116;
+  --focus: #8fa2ff;
+  --accent-text: #8fa2ff;
+  --error: #ff8a80;
+}
+
+:root[data-contrast='high'] {
+  --muted: var(--text);
+  --accent-soft-text: #ffffff;
+}
+
+:root[data-theme='dark'][data-contrast='high'] {
+  --bg: #000000;
+  --surface: #000000;
+  --text: #ffffff;
+  --muted: #ffffff;
+  --border: #ffffff;
+  --btn-bg: #ffffff;
+  --btn-fg: #000000;
+}
+
+/* A / A+ / A++ */
+:root[data-text='1'] {
+  font-size: 115%;
+}
+
+:root[data-text='2'] {
+  font-size: 130%;
+}
+
+:root[data-links='underline'] a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+:root[data-spacing='wide'] {
+  --line-height-body: 1.85;
+  --letter-spacing-body: 0.03em;
+  --word-spacing-body: 0.08em;
+}
+
+:root[data-spacing='wide'] :is(p, li, label, input, textarea) {
+  line-height: var(--line-height-body) !important;
+  letter-spacing: var(--letter-spacing-body);
+  word-spacing: var(--word-spacing-body);
+}
+
+:root[data-motion='reduce'] {
+  scroll-behavior: auto;
+}
+
+:root[data-motion='reduce'] *,
+:root[data-motion='reduce'] *::before,
+:root[data-motion='reduce'] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
 /* ---------- Base ---------- */
 
 *,
