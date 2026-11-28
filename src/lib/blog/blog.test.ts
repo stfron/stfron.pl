@@ -1,6 +1,7 @@
 import { compile } from '@mdx-js/mdx';
 import { describe, expect, it } from 'vitest';
 import { NBSP } from '../typography';
+import published from './published.json';
 import { loadPosts, parsePost, sortPosts } from './posts';
 import { countWords, readingMinutes } from './reading-time';
 import { remarkPolishTypography } from './remark-polish-typography';
@@ -69,6 +70,13 @@ describe('posts', () => {
         .sort(),
     ).toEqual(['agent-ai-koszyk', 'legacy', 'php-5-6-do-8-2']);
     expect(posts.filter((p) => p.draft)).toHaveLength(3);
+    // The proxy's list must match (run `pnpm blog:index` after adding a post).
+    expect(
+      posts
+        .filter((p) => !p.draft)
+        .map((p) => p.slug)
+        .sort(),
+    ).toEqual(published);
     expect(posts.filter((p) => p.draft).every((p) => p.category === 'project')).toBe(true);
   });
 });
