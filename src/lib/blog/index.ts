@@ -8,7 +8,13 @@ import { loadPosts, type Post, type PostMeta } from './posts';
 export async function getPublishedPosts(): Promise<PostMeta[]> {
   'use cache';
   cacheLife('max');
-  return (await loadPosts()).filter((p) => !p.draft).map(({ body: _body, ...meta }) => meta);
+  return (await loadPosts())
+    .filter((p) => !p.draft)
+    .map((post): PostMeta => {
+      const { body, ...meta } = post;
+      void body;
+      return meta;
+    });
 }
 
 export async function getPost(slug: string): Promise<Post | null> {

@@ -4,8 +4,6 @@ import matter from 'gray-matter';
 import { typo } from '../typography';
 import { readingMinutes } from './reading-time';
 
-export const BLOG_DIR = path.join(process.cwd(), 'content', 'blog');
-
 export type PostCategory = 'experience' | 'project';
 
 export interface PostMeta {
@@ -74,11 +72,17 @@ export function sortPosts<T extends PostMeta>(posts: T[]): T[] {
   });
 }
 
-export async function loadPosts(dir = BLOG_DIR): Promise<Post[]> {
-  const files = (await readdir(dir)).filter((f) => f.endsWith('.mdx'));
+/** Reads content/blog/*.mdx (paths kept static so output tracing stays scoped). */
+export async function loadPosts(): Promise<Post[]> {
+  const files = (await readdir(path.join(process.cwd(), 'content', 'blog'))).filter((f) =>
+    f.endsWith('.mdx'),
+  );
   const posts = await Promise.all(
     files.map(async (f) =>
-      parsePost(f.replace(/\.mdx$/, ''), await readFile(path.join(dir, f), 'utf8')),
+      parsePost(
+        f.replace(/\.mdx$/, ''),
+        await readFile(path.join(process.cwd(), 'content', 'blog', f), 'utf8'),
+      ),
     ),
   );
   return sortPosts(posts);
