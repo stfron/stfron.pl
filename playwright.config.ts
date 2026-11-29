@@ -23,6 +23,8 @@ export default defineConfig({
         command: `PORT=${PORT} HOSTNAME=127.0.0.1 pnpm start`,
         url: baseURL,
         reuseExistingServer: !process.env.CI,
+        // Contact form writes messages to the server log instead of sending e-mails.
+        env: { CONTACT_DELIVERY: 'log' },
         timeout: 120_000,
       },
 });
