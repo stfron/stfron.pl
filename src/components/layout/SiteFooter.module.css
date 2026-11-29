@@ -11,6 +11,14 @@
 }
 
 .link {
+  color: var(--text);
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-block: -0.75rem;
 }

@@ -33,6 +33,22 @@ test('unknown pages get a styled 404', async ({ page }) => {
   const res = await page.goto('/nie-ma-takiej-strony');
   expect(res?.status()).toBe(404);
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('404');
-  await expect(page.getByRole('link', { name: '← strona główna' })).toHaveAttribute('href', '/');
+  await expect(
+    page.getByRole('main').getByRole('link', { name: '← strona główna' }),
+  ).toHaveAttribute('href', '/');
   await expectNoA11yViolations(page);
+});
+
+test('footer links back from sub-pages', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('footer')).toContainText('Ta strona: Next.js');
+  await page.goto('/blog');
+  await expect(
+    page.locator('footer').getByRole('link', { name: '← strona główna' }),
+  ).toHaveAttribute('href', '/');
+  await page.goto('/blog/legacy');
+  await expect(page.locator('footer').getByRole('link', { name: '← blog' })).toHaveAttribute(
+    'href',
+    '/blog',
+  );
 });

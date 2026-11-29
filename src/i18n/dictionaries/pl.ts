@@ -75,7 +75,7 @@ export const pl = {
     honeypot: 'Zostaw to pole puste',
     submit: 'Wyślij wiadomość →',
     sending: 'Wysyłanie…',
-    required: '* pole wymagane',
+    required: 'pole wymagane',
     sentTitle: '✓ wiadomość wysłana',
     sentThanks: 'Dziękuję, {name}.',
     sentReply: 'Odpiszę na adres {email}.',
@@ -103,6 +103,8 @@ export const pl = {
   footer: {
     builtWith: 'Ta strona: Next.js',
     sourceCode: 'kod na GitHubie ↗',
+    backHome: '← strona główna',
+    backBlog: '← blog',
   },
   hero: {
     phrases: ['Zastępuję Excele aplikacjami.', 'Automatyzuję procesy.', 'Projektuję architekturę.'],
