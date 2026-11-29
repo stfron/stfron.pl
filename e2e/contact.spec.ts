@@ -57,3 +57,10 @@ test.describe('contact page', () => {
     await expect(page.getByLabel('Imię')).toHaveValue('');
   });
 });
+
+test('privacy policy placeholder is reachable from the form', async ({ page }) => {
+  await page.goto('/kontakt');
+  await page.getByRole('link', { name: 'polityki prywatności' }).click();
+  await expect(page).toHaveTitle('Polityka prywatności – Stanisław (stfron)');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Polityka prywatności');
+});

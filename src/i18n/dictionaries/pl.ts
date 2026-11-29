@@ -85,6 +85,13 @@ export const pl = {
     rateLimited:
       'Wysłano zbyt wiele wiadomości w krótkim czasie. Spróbuj ponownie za kilka minut albo napisz bezpośrednio na adres e-mail obok.',
   },
+  privacy: {
+    path: '~/stfron/polityka-prywatnosci',
+    title: 'Polityka prywatności',
+    lead: '[Treść polityki prywatności do uzupełnienia.]',
+    placeholder:
+      '[Do opisania: kto jest administratorem danych, jakie dane zbiera formularz kontaktowy, w jakim celu i na jakiej podstawie są przetwarzane, jak długo są przechowywane, komu mogą być przekazane (np. dostawcy poczty i hostingu) oraz jakie prawa przysługują osobie, której dane dotyczą. Strona nie używa analityki ani plików cookie śledzących.]',
+  },
   footer: {
     builtWith: 'Ta strona: Next.js',
     sourceCode: 'kod na GitHubie ↗',
