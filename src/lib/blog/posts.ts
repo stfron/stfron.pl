@@ -15,6 +15,8 @@ export interface PostMeta {
   tags: string[];
   /** ISO date (YYYY-MM-DD) or null while not set. */
   date: string | null;
+  /** Position among posts without a date (lower first). */
+  order: number | null;
   cta: string;
   draft: boolean;
   readingMinutes: number;
@@ -55,6 +57,7 @@ export function parsePost(slug: string, source: string): Post {
     category,
     tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
     date,
+    order: typeof data.order === 'number' ? data.order : null,
     cta: typo(asString(data.cta, 'cta', file)),
     draft: data.draft === true,
     readingMinutes: readingMinutes(content),
@@ -62,12 +65,17 @@ export function parsePost(slug: string, source: string): Post {
   };
 }
 
-/** Newest first; posts without a date go last, then alphabetically. */
+/** Newest first; undated posts go last, by `order`, then alphabetically. */
 export function sortPosts<T extends PostMeta>(posts: T[]): T[] {
   return [...posts].sort((a, b) => {
     if (a.date && b.date) return b.date.localeCompare(a.date);
     if (a.date) return -1;
     if (b.date) return 1;
+    if (a.order !== b.order) {
+      if (a.order === null) return 1;
+      if (b.order === null) return -1;
+      return a.order - b.order;
+    }
     return a.slug.localeCompare(b.slug);
   });
 }

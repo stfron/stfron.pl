@@ -52,8 +52,14 @@ describe('posts', () => {
     ).toThrow(/category/);
   });
 
-  it('sorts by date, undated last', () => {
-    const p = (slug: string, date: string | null) => ({ slug, date }) as never;
+  it('sorts by date, undated last by order', () => {
+    const p = (slug: string, date: string | null, order: number | null = null) =>
+      ({ slug, date, order }) as never;
+    expect(
+      sortPosts([p('z', null, 2), p('y', null), p('a', null, 1)]).map(
+        (x: { slug: string }) => x.slug,
+      ),
+    ).toEqual(['a', 'z', 'y']);
     expect(
       sortPosts([p('a', null), p('b', '2026-01-01'), p('c', '2026-05-01')]).map(
         (x: { slug: string }) => x.slug,

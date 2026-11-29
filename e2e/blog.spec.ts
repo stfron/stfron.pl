@@ -10,6 +10,7 @@ test.describe('blog', () => {
     const posts = page.getByRole('region', { name: 'Wpisy' }).getByRole('link');
     await expect(posts).toHaveCount(3);
     await expect(posts.first()).toContainText('min czytania');
+    await expect(posts.first()).toContainText('Jak wyprowadziłem projekt legacy na prostą');
 
     const all = page.getByRole('button', { name: 'Wszystko' });
     const projects = page.getByRole('button', { name: 'Projekty' });
