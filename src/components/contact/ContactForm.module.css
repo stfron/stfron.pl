@@ -61,8 +61,11 @@ textarea.input {
 
 .error {
   color: var(--error);
-  font-size: 0.9375rem;
-  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.req {
+  color: var(--error);
 }
 
 .consent {
@@ -114,8 +117,7 @@ textarea.input {
 }
 
 .required {
-  font-family: var(--font-mono);
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   color: var(--muted);
 }
 

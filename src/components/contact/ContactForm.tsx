@@ -100,7 +100,9 @@ export function ContactForm() {
       <label htmlFor={`pole-${field}`} className={styles.label}>
         {t.fields[field]}{' '}
         {required ? (
-          <span aria-hidden="true">*</span>
+          <span aria-hidden="true" className={styles.req}>
+            *
+          </span>
         ) : (
           <span className={styles.optional}>{t.optional}</span>
         )}
@@ -140,7 +142,10 @@ export function ContactForm() {
 
       <div className={styles.field}>
         <label htmlFor="pole-message" className={styles.label}>
-          {t.fields.message} <span aria-hidden="true">*</span>
+          {t.fields.message}{' '}
+          <span aria-hidden="true" className={styles.req}>
+            *
+          </span>
         </label>
         <textarea
           id="pole-message"
@@ -183,7 +188,10 @@ export function ContactForm() {
             <Link href="/polityka-prywatnosci" className={styles.link}>
               {t.consentLink}
             </Link>
-            {t.consentAfter} <span aria-hidden="true">*</span>
+            {t.consentAfter}{' '}
+            <span aria-hidden="true" className={styles.req}>
+              *
+            </span>
           </label>
         </div>
         {error('consent')}
@@ -199,7 +207,12 @@ export function ContactForm() {
         <button type="submit" className={buttons.dark} disabled={pending}>
           {pending ? t.sending : t.submit}
         </button>
-        <span className={styles.required}>{t.required}</span>
+        <span className={styles.required}>
+          <span aria-hidden="true" className={styles.req}>
+            *
+          </span>{' '}
+          {t.required}
+        </span>
       </div>
     </form>
   );
