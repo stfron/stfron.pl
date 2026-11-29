@@ -40,6 +40,10 @@
   flex: 999 1 560px;
   min-width: 0;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+/* Higher specificity than the shared .slider gap (24px), as in the design. */
+.layout .tiles {
   gap: 1rem;
 }
 
@@ -96,6 +100,10 @@
 }
 
 @media (max-width: 640px) {
+  .layout .tiles {
+    gap: 0.875rem;
+  }
+
   .person {
     max-width: none;
     flex-basis: 100%;

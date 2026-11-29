@@ -24,7 +24,9 @@ export function CtaBlock() {
           {t.common.talk}
         </Link>
         <CopyButton value={site.email} className={styles.copyEmail}>
+          {/* Trailing space keeps "adres: e-mail" apart for screen readers. */}
           {t.cta.copyPrefix}
+          <br />
           {site.email}
         </CopyButton>
       </div>
