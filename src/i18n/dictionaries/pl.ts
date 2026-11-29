@@ -92,6 +92,14 @@ export const pl = {
     placeholder:
       '[Do opisania: kto jest administratorem danych, jakie dane zbiera formularz kontaktowy, w jakim celu i na jakiej podstawie są przetwarzane, jak długo są przechowywane, komu mogą być przekazane (np. dostawcy poczty i hostingu) oraz jakie prawa przysługują osobie, której dane dotyczą. Strona nie używa analityki ani plików cookie śledzących.]',
   },
+  notFound: {
+    path: '~/stfron/404',
+    title: '404',
+    lead: 'Tej strony nie ma albo została przeniesiona.',
+    terminal: 'zsh: no such file or directory',
+    home: '← strona główna',
+    blog: 'Blog',
+  },
   footer: {
     builtWith: 'Ta strona: Next.js',
     sourceCode: 'kod na GitHubie ↗',
