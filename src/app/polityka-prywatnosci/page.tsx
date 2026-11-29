@@ -5,6 +5,8 @@ import styles from './page.module.css';
 
 export const metadata: Metadata = {
   title: 'Polityka prywatności – Stanisław (stfron)',
+  alternates: { canonical: '/polityka-prywatnosci' },
+  openGraph: { title: 'Polityka prywatności – Stanisław (stfron)', url: '/polityka-prywatnosci' },
 };
 
 // Placeholder until the policy text is ready (see TODO.md).

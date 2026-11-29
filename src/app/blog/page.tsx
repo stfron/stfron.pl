@@ -8,6 +8,8 @@ import styles from './page.module.css';
 
 export const metadata: Metadata = {
   title: 'Blog – Stanisław (stfron)',
+  alternates: { canonical: '/blog' },
+  openGraph: { title: 'Blog – Stanisław (stfron)', url: '/blog' },
 };
 
 export default async function BlogPage() {

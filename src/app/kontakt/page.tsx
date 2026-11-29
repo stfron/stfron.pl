@@ -8,6 +8,8 @@ import styles from './page.module.css';
 
 export const metadata: Metadata = {
   title: 'Kontakt – Stanisław (stfron)',
+  alternates: { canonical: '/kontakt' },
+  openGraph: { title: 'Kontakt – Stanisław (stfron)', url: '/kontakt' },
 };
 
 export default function ContactPage() {

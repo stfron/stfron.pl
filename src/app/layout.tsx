@@ -4,13 +4,32 @@ import { SiteFooter } from '@/components/layout/SiteFooter';
 import { SiteHeader } from '@/components/layout/SiteHeader';
 import { SkipLink } from '@/components/layout/SkipLink';
 import { ToastProvider } from '@/components/ui/Toast';
+import { site } from '@/config/site';
+import { getDictionary } from '@/i18n';
 import { A11Y_INIT_SCRIPT } from '@/lib/a11y';
 import { jetbrainsMono, spaceGrotesk } from './fonts';
 import styles from './layout.module.css';
 import './globals.css';
 
+const title = 'Stanisław (stfron) – oprogramowanie dla firm';
+const description = getDictionary().hero.bio;
+
 export const metadata: Metadata = {
-  title: 'Stanisław (stfron) – oprogramowanie dla firm',
+  metadataBase: new URL(site.url),
+  title,
+  description,
+  applicationName: 'stfron',
+  authors: [{ name: site.name, url: site.url }],
+  alternates: { canonical: '/' },
+  openGraph: {
+    type: 'website',
+    locale: 'pl_PL',
+    siteName: 'Stanisław (stfron)',
+    title,
+    description,
+    url: '/',
+  },
+  twitter: { card: 'summary_large_image', title, description },
 };
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {
