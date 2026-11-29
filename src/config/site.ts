@@ -9,10 +9,10 @@ export const site = {
   email: 'stanislaw.szymon.fron@gmail.com',
   phone: '[+48 000 000 000]',
   links: {
-    github: 'https://github.com/StanislawFron',
+    github: 'https://github.com/stfron',
     linkedin: '#', // TODO: LinkedIn profile URL
     cv: '#', // TODO: CV (PDF)
-    repo: 'https://github.com/StanislawFron/stfron.pl',
+    repo: 'https://github.com/stfron/stfron.pl',
   },
   footer: {
     weightKb: '[waga]',

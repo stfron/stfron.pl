@@ -15,7 +15,7 @@ Placeholdery na stronie są w nawiasach kwadratowych, np. `[waga]`. Po uzupełni
 
 - [ ] **LinkedIn**: `site.links.linkedin`.
 - [ ] **CV (PDF)**: wrzucić plik do `public/` i ustawić `site.links.cv`.
-- [ ] **GitHub i repozytorium strony**: ustawione na `github.com/StanislawFron` i `github.com/StanislawFron/stfron.pl`; sprawdzić po utworzeniu repozytorium.
+- [ ] **GitHub i repozytorium strony**: `github.com/stfron` i `github.com/stfron/stfron.pl`.
 
 ## Dema
 

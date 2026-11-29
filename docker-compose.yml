@@ -2,7 +2,7 @@
 # Production: docker compose pull && docker compose up -d   (image built by CI, see README)
 services:
   web:
-    image: ghcr.io/stanislawfron/stfron.pl:${IMAGE_TAG:-latest}
+    image: ghcr.io/stfron/stfron.pl:${IMAGE_TAG:-latest}
     build:
       context: .
       args:

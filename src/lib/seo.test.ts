@@ -11,7 +11,7 @@ describe('seo', () => {
   });
 
   it('skips placeholder links in Person.sameAs', () => {
-    expect(personJsonLd().sameAs).toEqual(['https://github.com/StanislawFron']);
+    expect(personJsonLd().sameAs).toEqual(['https://github.com/stfron']);
   });
 
   it('adds datePublished only when the post has a date', () => {
